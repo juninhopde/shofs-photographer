@@ -1,0 +1,10 @@
+.claude/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
+
+# documentos internos (pendencias, benchmark): ficam so no computador
+docs/

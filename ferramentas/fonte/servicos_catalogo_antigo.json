@@ -1,0 +1,974 @@
+{
+  "_aviso": "Gerado a partir dos PDFs de proposta 2026. Valores em centavos. As parcelas marcadas na carga como suspeitas devem ser confirmadas pela fotógrafa.",
+  "servicos": [
+    {
+      "id": "cha-bebe-fraldas",
+      "nome": "Chá de Bebê | Fraldas",
+      "apelidos": [
+        "cha de bebe",
+        "chá de bebê",
+        "cha de fraldas",
+        "chá de fraldas",
+        "cha fraldas"
+      ],
+      "arquivo_pdf": "PROPOSTA CHÁ BEBÊ  FRALDAS - 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": false,
+      "pacotes": [
+        {
+          "id": "cha-bebe-fraldas:1",
+          "nivel": 1,
+          "nome": "Cobertura Completa",
+          "inclui": "cobertura de até 4 horas de festa; 1 fotógrafo auxiliar; tratamento de todas as fotos; envio das fotos por link em alta qualidade; caixa com pen drive e 20 fotos reveladas 10x15; sem limite de fotos; 1 quadro 62x85; teaser de melhores momentos em HD",
+          "preco_centavos": 157000,
+          "parcelas_max": 10
+        },
+        {
+          "id": "cha-bebe-fraldas:2",
+          "nivel": 2,
+          "nome": "Cobertura Light",
+          "inclui": "cobertura de até 4 horas de festa; 1 fotógrafo; tratamento de todas as fotos; envio das fotos por link em alta qualidade; caixa com pen drive e 20 fotos reveladas 10x15; sem limite de fotos; 1 quadro 62x85",
+          "preco_centavos": 117000,
+          "parcelas_max": 8
+        },
+        {
+          "id": "cha-bebe-fraldas:3",
+          "nivel": 3,
+          "nome": "Cobertura Exclusive",
+          "inclui": "cobertura de até 4 horas de festa; 1 fotógrafo; tratamento de todas as fotos; envio das fotos por link em alta qualidade; sem limite de fotos",
+          "preco_centavos": 87000,
+          "parcelas_max": 6
+        },
+        {
+          "id": "cha-bebe-fraldas:4",
+          "nivel": 4,
+          "nome": "Cobertura Essencial",
+          "inclui": "cobertura de até 3 horas; 1 fotógrafo; tratamento de todas as fotos; envio das fotos por link em alta qualidade; sem limite de fotos",
+          "preco_centavos": 68000,
+          "parcelas_max": 4
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Hora extra",
+          "preco_centavos": 22000
+        }
+      ]
+    },
+    {
+      "id": "aniversario-infantil",
+      "nome": "Cobertura de Aniversário Infantil",
+      "apelidos": [
+        "aniversario infantil",
+        "aniversário infantil",
+        "festa infantil",
+        "aniversario de crianca",
+        "aniversário de criança"
+      ],
+      "arquivo_pdf": "PROPOSTA ANIVERSÁRIO INFANTIL - 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": false,
+      "pacotes": [
+        {
+          "id": "aniversario-infantil:1",
+          "nivel": 1,
+          "nome": "Cobertura Completa",
+          "inclui": "cobertura de até 4 horas de festa; 1 fotógrafo auxiliar; tratamento de todas as fotos; envio das fotos por link em alta qualidade; caixa com pen drive e 20 fotos reveladas 10x15; sem limite de fotos; 1 quadro 62x85; teaser de melhores momentos em HD",
+          "preco_centavos": 157000,
+          "parcelas_max": 10
+        },
+        {
+          "id": "aniversario-infantil:2",
+          "nivel": 2,
+          "nome": "Cobertura Light",
+          "inclui": "cobertura de até 4 horas de festa; 1 fotógrafo; tratamento de todas as fotos; envio das fotos por link em alta qualidade; caixa com pen drive e 20 fotos reveladas 10x15; sem limite de fotos; 1 quadro 62x85",
+          "preco_centavos": 117000,
+          "parcelas_max": 8
+        },
+        {
+          "id": "aniversario-infantil:3",
+          "nivel": 3,
+          "nome": "Cobertura Exclusive",
+          "inclui": "cobertura de até 4 horas de festa; 1 fotógrafo; tratamento de todas as fotos; envio das fotos por link em alta qualidade; sem limite de fotos",
+          "preco_centavos": 87000,
+          "parcelas_max": 6
+        },
+        {
+          "id": "aniversario-infantil:4",
+          "nivel": 4,
+          "nome": "Cobertura Essencial",
+          "inclui": "cobertura de até 3 horas; 1 fotógrafo; tratamento de todas as fotos; envio das fotos por link em alta qualidade; sem limite de fotos",
+          "preco_centavos": 68000,
+          "parcelas_max": 4
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Hora extra",
+          "preco_centavos": 22000
+        }
+      ]
+    },
+    {
+      "id": "cha-revelacao",
+      "nome": "Chá Revelação",
+      "apelidos": [
+        "cha revelacao",
+        "chá revelação",
+        "revelacao",
+        "revelação"
+      ],
+      "arquivo_pdf": "PROPOSTA CHÁ REVELAÇÃO - 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": false,
+      "pacotes": [
+        {
+          "id": "cha-revelacao:1",
+          "nivel": 1,
+          "nome": "Cobertura Completa",
+          "inclui": "cobertura de até 4 horas de festa; 1 fotógrafo auxiliar; tratamento de todas as fotos; envio das fotos por link em alta qualidade; caixa com pen drive e 20 fotos reveladas 10x15; sem limite de fotos; 1 quadro 62x85; teaser de melhores momentos em HD",
+          "preco_centavos": 157000,
+          "parcelas_max": 10
+        },
+        {
+          "id": "cha-revelacao:2",
+          "nivel": 2,
+          "nome": "Cobertura Light",
+          "inclui": "cobertura de até 4 horas de festa; 1 fotógrafo; tratamento de todas as fotos; envio das fotos por link em alta qualidade; caixa com pen drive e 20 fotos reveladas 10x15; sem limite de fotos; 1 quadro 62x85",
+          "preco_centavos": 117000,
+          "parcelas_max": 8
+        },
+        {
+          "id": "cha-revelacao:3",
+          "nivel": 3,
+          "nome": "Cobertura Exclusive",
+          "inclui": "cobertura de até 4 horas de festa; 1 fotógrafo; tratamento de todas as fotos; envio das fotos por link em alta qualidade; sem limite de fotos",
+          "preco_centavos": 87000,
+          "parcelas_max": 6
+        },
+        {
+          "id": "cha-revelacao:4",
+          "nivel": 4,
+          "nome": "Cobertura Essencial",
+          "inclui": "cobertura de até 3 horas; 1 fotógrafo; tratamento de todas as fotos; envio das fotos por link em alta qualidade; sem limite de fotos",
+          "preco_centavos": 68000,
+          "parcelas_max": 4
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Hora extra",
+          "preco_centavos": 22000
+        }
+      ]
+    },
+    {
+      "id": "batizado",
+      "nome": "Cobertura de Batizado",
+      "apelidos": [
+        "batizado",
+        "batismo"
+      ],
+      "arquivo_pdf": "PROPOSTA COBERTURA DE BATIZADO - 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": false,
+      "pacotes": [
+        {
+          "id": "batizado:1",
+          "nivel": 1,
+          "nome": "Batizado Premium",
+          "inclui": "cobertura do batizado; 1 fotógrafo; todas as fotos entregues e tratadas; cobertura da recepção dos convidados de até 2h30; envio das fotos por link em alta qualidade; teaser em vídeo full HD dos melhores momentos; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 147000,
+          "parcelas_max": 7
+        },
+        {
+          "id": "batizado:2",
+          "nivel": 2,
+          "nome": "Batizado Completo",
+          "inclui": "cobertura do batizado; 1 fotógrafo; todas as fotos entregues e tratadas; cobertura da recepção dos convidados de até 2h; envio das fotos por link em alta qualidade; caixa com pen drive e 10 fotos reveladas 10x15",
+          "preco_centavos": 107000,
+          "parcelas_max": 6
+        },
+        {
+          "id": "batizado:3",
+          "nivel": 3,
+          "nome": "Exclusive",
+          "inclui": "cobertura do batizado; 1 fotógrafo; todas as fotos entregues e tratadas; envio das fotos por link em alta qualidade; caixa com pen drive e 10 fotos reveladas 10x15",
+          "preco_centavos": 73000,
+          "parcelas_max": 6
+        },
+        {
+          "id": "batizado:4",
+          "nivel": 4,
+          "nome": "Essencial",
+          "inclui": "cobertura do batizado; 1 fotógrafo; todas as fotos entregues e tratadas; envio das fotos por link em alta qualidade",
+          "preco_centavos": 58000,
+          "parcelas_max": 4
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Hora extra",
+          "preco_centavos": 22000
+        }
+      ]
+    },
+    {
+      "id": "casamento-civil",
+      "nome": "Casamento Civil",
+      "apelidos": [
+        "casamento civil",
+        "civil",
+        "casar no civil"
+      ],
+      "arquivo_pdf": "PROPOSTA CASAMENTO CIVIL - 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": false,
+      "pacotes": [
+        {
+          "id": "casamento-civil:1",
+          "nivel": 1,
+          "nome": "Cobertura Premium",
+          "inclui": "ensaio pré-wedding de casal com 20 fotos (tratamento de pele e de imagem no ensaio); cobertura do civil; ensaio do casal pós-civil (30 min); fotos da recepção aos convidados pós-civil (até 2h); 1 fotógrafo; tratamento de imagem; envio das fotos por link em alta qualidade; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 145000,
+          "parcelas_max": 8
+        },
+        {
+          "id": "casamento-civil:2",
+          "nivel": 2,
+          "nome": "Cobertura Completa",
+          "inclui": "ensaio pré-wedding de casal com 15 fotos (tratamento de pele e de imagem no ensaio); cobertura do civil; ensaio do casal pós-civil (30 min); 1 fotógrafo; tratamento de imagem; envio das fotos por link em alta qualidade; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 117000,
+          "parcelas_max": 7
+        },
+        {
+          "id": "casamento-civil:3",
+          "nivel": 3,
+          "nome": "Cobertura Exclusive",
+          "inclui": "cobertura do civil; ensaio do casal pós-civil (30 min); 1 fotógrafo; tratamento de imagem; envio das fotos por link em alta qualidade; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 65000,
+          "parcelas_max": 5
+        },
+        {
+          "id": "casamento-civil:4",
+          "nivel": 4,
+          "nome": "Cobertura Essencial",
+          "inclui": "cobertura do civil; ensaio do casal pós-civil (30 min); 1 fotógrafo; tratamento de imagem; envio das fotos por link em alta qualidade",
+          "preco_centavos": 48000,
+          "parcelas_max": 4
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Hora extra",
+          "preco_centavos": 22000
+        }
+      ]
+    },
+    {
+      "id": "casamento",
+      "nome": "Casamento (Wedding Day)",
+      "apelidos": [
+        "casamento",
+        "wedding",
+        "wedding day",
+        "casar",
+        "noiva",
+        "noivo"
+      ],
+      "arquivo_pdf": "PROPOSTA WEDDIND DAY - 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": false,
+      "pacotes": [
+        {
+          "id": "casamento:1",
+          "nivel": 1,
+          "nome": "Cobertura Completa",
+          "inclui": "ensaio pré-wedding com 30 fotos; 2 fotógrafos auxiliares; making of da noiva e do noivo; cobertura do civil; cobertura da cerimônia completa; ensaio pós-wedding; cobertura da recepção aos convidados; tratamento de todas as fotos; envio das fotos por link em alta qualidade; caixa com pen drive e 20 fotos reveladas 10x15; cerimonial sem limite de fotos",
+          "preco_centavos": 347000,
+          "parcelas_max": 10
+        },
+        {
+          "id": "casamento:2",
+          "nivel": 2,
+          "nome": "Cobertura Light",
+          "inclui": "ensaio pré-wedding com 25 fotos; 1 fotógrafo; making of da noiva; cobertura do civil; cobertura da cerimônia completa; ensaio pós-wedding; cobertura da recepção aos convidados; tratamento de todas as fotos; envio das fotos por link em alta qualidade; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 287000,
+          "parcelas_max": 8
+        },
+        {
+          "id": "casamento:3",
+          "nivel": 3,
+          "nome": "Cobertura Essencial",
+          "inclui": "1 fotógrafo auxiliar; cobertura da cerimônia completa; ensaio pós-wedding, incluindo o ensaio com padrinhos; tratamento de todas as fotos; envio das fotos por link em alta qualidade; cerimonial sem limite de fotos",
+          "preco_centavos": 107000,
+          "parcelas_max": 5
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Hora extra",
+          "preco_centavos": 22000
+        }
+      ]
+    },
+    {
+      "id": "debutante",
+      "nome": "Debutante",
+      "apelidos": [
+        "debutante",
+        "15 anos",
+        "festa de 15",
+        "quinze anos"
+      ],
+      "arquivo_pdf": "PROPOSTA DEBUTANTE - 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": false,
+      "pacotes": [
+        {
+          "id": "debutante:1",
+          "nivel": 1,
+          "nome": "Cobertura Completa",
+          "inclui": "ensaio fotográfico com 30 fotos; teaser do ensaio; 2 fotógrafos auxiliares; making of da debutante; cobertura da festa completa; cobertura da recepção aos convidados; tratamento de todas as fotos; envio das fotos por link em alta qualidade; teaser da festa; caixa com pen drive e 20 fotos reveladas 10x15; festa sem limite de fotos; 1 quadro 62x85",
+          "preco_centavos": 317000,
+          "parcelas_max": 10
+        },
+        {
+          "id": "debutante:2",
+          "nivel": 2,
+          "nome": "Cobertura Light",
+          "inclui": "ensaio fotográfico com 25 fotos; 2 fotógrafos auxiliares; making of da debutante; cobertura da festa completa; cobertura da recepção aos convidados; tratamento de todas as fotos; envio das fotos por link em alta qualidade; caixa com pen drive e 20 fotos reveladas 10x15; festa sem limite de fotos; 1 quadro 62x85",
+          "preco_centavos": 297000,
+          "parcelas_max": 8
+        },
+        {
+          "id": "debutante:3",
+          "nivel": 3,
+          "nome": "Cobertura Exclusive",
+          "inclui": "ensaio fotográfico com 20 fotos; 1 fotógrafo auxiliar; making of da debutante; cobertura da festa completa; cobertura da recepção aos convidados; tratamento de todas as fotos; envio das fotos por link em alta qualidade; caixa com pen drive e 20 fotos reveladas 10x15; festa sem limite de fotos; 1 quadro 62x85",
+          "preco_centavos": 217000,
+          "parcelas_max": 5
+        },
+        {
+          "id": "debutante:4",
+          "nivel": 4,
+          "nome": "Cobertura Essencial",
+          "inclui": "ensaio fotográfico com 15 fotos; 1 fotógrafo; cobertura da festa completa; cobertura da recepção aos convidados; tratamento de todas as fotos; envio das fotos por link em alta qualidade; festa sem limite de fotos",
+          "preco_centavos": 168000,
+          "parcelas_max": 7
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Hora extra",
+          "preco_centavos": 22000
+        }
+      ]
+    },
+    {
+      "id": "ensaio-corporativo-feminino",
+      "nome": "Ensaio Corporativo Feminino",
+      "apelidos": [
+        "corporativo feminino",
+        "foto profissional feminina"
+      ],
+      "arquivo_pdf": "PROPOSTA ENSAIO CORPORATIVO FEMININO - 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": false,
+      "pacotes": [
+        {
+          "id": "ensaio-corporativo-feminino:1",
+          "nivel": 1,
+          "nome": "Ensaio Premium",
+          "inclui": "30 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; teaser em vídeo dos melhores momentos; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 157000,
+          "parcelas_max": 8
+        },
+        {
+          "id": "ensaio-corporativo-feminino:2",
+          "nivel": 2,
+          "nome": "Ensaio Completo",
+          "inclui": "25 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 107000,
+          "parcelas_max": 7
+        },
+        {
+          "id": "ensaio-corporativo-feminino:3",
+          "nivel": 3,
+          "nome": "Ensaio Exclusive",
+          "inclui": "20 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 85000,
+          "parcelas_max": 6
+        },
+        {
+          "id": "ensaio-corporativo-feminino:4",
+          "nivel": 4,
+          "nome": "Mini Essencial",
+          "inclui": "15 fotos tratadas; 1 fotógrafo; ensaio em studio; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade",
+          "preco_centavos": 58000,
+          "parcelas_max": 4
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Foto digital extra",
+          "preco_centavos": 1500
+        }
+      ]
+    },
+    {
+      "id": "ensaio-corporativo-masculino",
+      "nome": "Ensaio Corporativo Masculino",
+      "apelidos": [
+        "corporativo masculino",
+        "foto profissional masculina"
+      ],
+      "arquivo_pdf": "PROPOSTA ENSAIO CORPORATIVO MASCULINO - 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": false,
+      "pacotes": [
+        {
+          "id": "ensaio-corporativo-masculino:1",
+          "nivel": 1,
+          "nome": "Ensaio Premium",
+          "inclui": "30 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; teaser em vídeo dos melhores momentos; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 157000,
+          "parcelas_max": 8
+        },
+        {
+          "id": "ensaio-corporativo-masculino:2",
+          "nivel": 2,
+          "nome": "Ensaio Completo",
+          "inclui": "25 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 107000,
+          "parcelas_max": 7
+        },
+        {
+          "id": "ensaio-corporativo-masculino:3",
+          "nivel": 3,
+          "nome": "Ensaio Exclusive",
+          "inclui": "20 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 85000,
+          "parcelas_max": 6
+        },
+        {
+          "id": "ensaio-corporativo-masculino:4",
+          "nivel": 4,
+          "nome": "Mini Essencial",
+          "inclui": "15 fotos tratadas; 1 fotógrafo; ensaio em studio; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade",
+          "preco_centavos": 58000,
+          "parcelas_max": 4
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Foto digital extra",
+          "preco_centavos": 1500
+        }
+      ]
+    },
+    {
+      "id": "ensaio-casal",
+      "nome": "Ensaio de Casal",
+      "apelidos": [
+        "ensaio de casal",
+        "casal",
+        "namorados"
+      ],
+      "arquivo_pdf": "PROPOSTA ENSAIO FOTOGRÁFICO DE CASAL - 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": false,
+      "pacotes": [
+        {
+          "id": "ensaio-casal:1",
+          "nivel": 1,
+          "nome": "Ensaio Premium",
+          "inclui": "30 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; teaser em vídeo dos melhores momentos; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 137000,
+          "parcelas_max": 10
+        },
+        {
+          "id": "ensaio-casal:2",
+          "nivel": 2,
+          "nome": "Ensaio Completo",
+          "inclui": "25 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 107000,
+          "parcelas_max": 8
+        },
+        {
+          "id": "ensaio-casal:3",
+          "nivel": 3,
+          "nome": "Ensaio Exclusive",
+          "inclui": "20 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 85000,
+          "parcelas_max": 6
+        },
+        {
+          "id": "ensaio-casal:4",
+          "nivel": 4,
+          "nome": "Mini Essencial",
+          "inclui": "15 fotos tratadas; 1 fotógrafo; ensaio em studio; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade",
+          "preco_centavos": 58000,
+          "parcelas_max": 4
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Foto digital extra",
+          "preco_centavos": 1500
+        }
+      ]
+    },
+    {
+      "id": "ensaio-familia",
+      "nome": "Ensaio de Família",
+      "apelidos": [
+        "ensaio de familia",
+        "ensaio de família",
+        "familia",
+        "família"
+      ],
+      "arquivo_pdf": "PROPOSTA ENSAIO FOTOGRÁFICO FAMILÍA - 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": false,
+      "pacotes": [
+        {
+          "id": "ensaio-familia:1",
+          "nivel": 1,
+          "nome": "Ensaio Premium",
+          "inclui": "30 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; teaser em vídeo dos melhores momentos; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 137000,
+          "parcelas_max": 10
+        },
+        {
+          "id": "ensaio-familia:2",
+          "nivel": 2,
+          "nome": "Ensaio Completo",
+          "inclui": "25 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 107000,
+          "parcelas_max": 8
+        },
+        {
+          "id": "ensaio-familia:3",
+          "nivel": 3,
+          "nome": "Ensaio Exclusive",
+          "inclui": "20 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 85000,
+          "parcelas_max": 6
+        },
+        {
+          "id": "ensaio-familia:4",
+          "nivel": 4,
+          "nome": "Mini Essencial",
+          "inclui": "15 fotos tratadas; 1 fotógrafo; ensaio em studio; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade",
+          "preco_centavos": 58000,
+          "parcelas_max": 4
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Foto digital extra",
+          "preco_centavos": 1500
+        }
+      ]
+    },
+    {
+      "id": "ensaio-sensual",
+      "nome": "Ensaio Sensual",
+      "apelidos": [
+        "ensaio sensual",
+        "sensual",
+        "boudoir"
+      ],
+      "arquivo_pdf": "PROPOSTA ENSAIO SENSUAL 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": false,
+      "pacotes": [
+        {
+          "id": "ensaio-sensual:1",
+          "nivel": 1,
+          "nome": "Ensaio Premium",
+          "inclui": "30 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; teaser em vídeo dos melhores momentos; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 137000,
+          "parcelas_max": 10
+        },
+        {
+          "id": "ensaio-sensual:2",
+          "nivel": 2,
+          "nome": "Ensaio Completo",
+          "inclui": "25 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 107000,
+          "parcelas_max": 8
+        },
+        {
+          "id": "ensaio-sensual:3",
+          "nivel": 3,
+          "nome": "Ensaio Exclusive",
+          "inclui": "20 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 85000,
+          "parcelas_max": 6
+        },
+        {
+          "id": "ensaio-sensual:4",
+          "nivel": 4,
+          "nome": "Mini Essencial",
+          "inclui": "15 fotos tratadas; 1 fotógrafo; ensaio em studio; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade",
+          "preco_centavos": 58000,
+          "parcelas_max": 4
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Foto digital extra",
+          "preco_centavos": 1500
+        }
+      ]
+    },
+    {
+      "id": "ensaio-aniversario",
+      "nome": "Ensaio de Aniversário",
+      "apelidos": [
+        "ensaio de aniversario",
+        "ensaio de aniversário",
+        "ensaio aniversario"
+      ],
+      "arquivo_pdf": "PROPOSTA ENSAIO FOTOGRÁFICO ANIVERSÁRIO - 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": false,
+      "pacotes": [
+        {
+          "id": "ensaio-aniversario:1",
+          "nivel": 1,
+          "nome": "Ensaio Premium",
+          "inclui": "30 fotos tratadas; 1 fotógrafo; balões, balão com número, vela, faísca, champanhe, taça, confete e tubo; ensaio em studio ou externo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; teaser em vídeo dos melhores momentos; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 137000,
+          "parcelas_max": 10
+        },
+        {
+          "id": "ensaio-aniversario:2",
+          "nivel": 2,
+          "nome": "Ensaio Completo",
+          "inclui": "25 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; balões, balão com número, vela, faísca, champanhe, taça, confete e tubo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 107000,
+          "parcelas_max": 8
+        },
+        {
+          "id": "ensaio-aniversario:3",
+          "nivel": 3,
+          "nome": "Ensaio Exclusive",
+          "inclui": "20 fotos tratadas; 1 fotógrafo; ensaio em studio ou externo; balões, balão com número, vela, faísca, champanhe, taça, confete e tubo; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 85000,
+          "parcelas_max": 6
+        },
+        {
+          "id": "ensaio-aniversario:4",
+          "nivel": 4,
+          "nome": "Mini Essencial",
+          "inclui": "15 fotos tratadas; 1 fotógrafo; ensaio em studio; balões, balão com número, vela e faísca; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade",
+          "preco_centavos": 58000,
+          "parcelas_max": 4
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Foto digital extra",
+          "preco_centavos": 1500
+        }
+      ]
+    },
+    {
+      "id": "ensaio-infantil",
+      "nome": "Ensaio Infantil",
+      "apelidos": [
+        "ensaio infantil",
+        "ensaio de crianca",
+        "ensaio de criança",
+        "ensaio de bebe",
+        "ensaio de bebê"
+      ],
+      "arquivo_pdf": "PROPOSTA ENSAIO INFANTIL - 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": false,
+      "pacotes": [
+        {
+          "id": "ensaio-infantil:1",
+          "nivel": 1,
+          "nome": "Ensaio Premium",
+          "inclui": "30 fotos tratadas; 1 fotógrafo; 3 cenários diferentes; ensaio em studio; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; teaser em vídeo dos melhores momentos; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 137000,
+          "parcelas_max": 10
+        },
+        {
+          "id": "ensaio-infantil:2",
+          "nivel": 2,
+          "nome": "Ensaio Completo",
+          "inclui": "25 fotos tratadas; 1 fotógrafo; 2 cenários diferentes; ensaio em studio; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 107000,
+          "parcelas_max": 8
+        },
+        {
+          "id": "ensaio-infantil:3",
+          "nivel": 3,
+          "nome": "Ensaio Exclusive",
+          "inclui": "20 fotos tratadas; 1 fotógrafo; 2 cenários diferentes; ensaio em studio; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 85000,
+          "parcelas_max": 5
+        },
+        {
+          "id": "ensaio-infantil:4",
+          "nivel": 4,
+          "nome": "Ensaio Essencial",
+          "inclui": "15 fotos tratadas; 1 fotógrafo; 2 cenários diferentes; ensaio em studio; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade",
+          "preco_centavos": 58000,
+          "parcelas_max": 7
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Foto digital extra",
+          "preco_centavos": 1500
+        }
+      ]
+    },
+    {
+      "id": "newborn",
+      "nome": "Ensaio Newborn",
+      "apelidos": [
+        "newborn",
+        "recem nascido",
+        "recém-nascido",
+        "recem-nascido"
+      ],
+      "arquivo_pdf": "PROPOSTA NEWBORN - 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": false,
+      "pacotes": [
+        {
+          "id": "newborn:1",
+          "nivel": 1,
+          "nome": "Ensaio Premium",
+          "inclui": "30 fotos tratadas; 1 fotógrafo; ensaio em studio; roupinhas, wraps, acessórios e cenários inclusos; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 147000,
+          "parcelas_max": 10
+        },
+        {
+          "id": "newborn:2",
+          "nivel": 2,
+          "nome": "Ensaio Completo",
+          "inclui": "25 fotos tratadas; 1 fotógrafo; ensaio em studio; roupinhas, wraps, acessórios e cenários inclusos; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 117000,
+          "parcelas_max": 8
+        },
+        {
+          "id": "newborn:3",
+          "nivel": 3,
+          "nome": "Ensaio Exclusive",
+          "inclui": "20 fotos tratadas; 1 fotógrafo; ensaio em studio; roupinhas, wraps, acessórios e cenários inclusos; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 95000,
+          "parcelas_max": 5
+        },
+        {
+          "id": "newborn:4",
+          "nivel": 4,
+          "nome": "Mini Essencial",
+          "inclui": "15 fotos tratadas; 1 fotógrafo; ensaio em studio; roupinhas, wraps, acessórios e cenários inclusos; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade",
+          "preco_centavos": 68000,
+          "parcelas_max": 7
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Foto digital extra",
+          "preco_centavos": 1500
+        }
+      ]
+    },
+    {
+      "id": "smash-the-cake",
+      "nome": "Ensaio Smash the Cake",
+      "apelidos": [
+        "smash the cake",
+        "smash",
+        "smash the cake"
+      ],
+      "arquivo_pdf": "PROPOSTA SMASH THE CAKE - 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": false,
+      "pacotes": [
+        {
+          "id": "smash-the-cake:1",
+          "nivel": 1,
+          "nome": "Ensaio Premium",
+          "inclui": "30 fotos tratadas; fotos no bolo e na banheira; 1 fotógrafo; ensaio em studio; roupinha, acessórios e cenários inclusos; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 147000,
+          "parcelas_max": 8
+        },
+        {
+          "id": "smash-the-cake:2",
+          "nivel": 2,
+          "nome": "Ensaio Completo",
+          "inclui": "20 fotos tratadas; fotos no bolo e na banheira; 1 fotógrafo; ensaio em studio; roupinha, acessórios e cenários inclusos; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 117000,
+          "parcelas_max": 6
+        },
+        {
+          "id": "smash-the-cake:3",
+          "nivel": 3,
+          "nome": "Ensaio Exclusive",
+          "inclui": "20 fotos tratadas; fotos no bolo e na banheira; 1 fotógrafo; ensaio em studio; roupinha, acessórios e cenários inclusos; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 95000,
+          "parcelas_max": 7
+        },
+        {
+          "id": "smash-the-cake:4",
+          "nivel": 4,
+          "nome": "Ensaio Essencial",
+          "inclui": "15 fotos tratadas; fotos no bolo; 1 fotógrafo; ensaio em studio; roupinha, acessórios e cenários inclusos; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade",
+          "preco_centavos": 68000,
+          "parcelas_max": 5
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Foto digital extra",
+          "preco_centavos": 1500
+        }
+      ]
+    },
+    {
+      "id": "natal",
+      "nome": "Especial de Natal",
+      "apelidos": [
+        "natal",
+        "ensaio de natal",
+        "especial de natal",
+        "natalino"
+      ],
+      "arquivo_pdf": "PROPOSTA ESPECIAL DE NATAL - 2026.pdf",
+      "pdf_url": "TODO: link público do PDF (ex.: Drive/Cloudflare) para envio pelo WhatsApp",
+      "ano_tabela": 2026,
+      "vigencia_ate": null,
+      "sazonal": true,
+      "pacotes": [
+        {
+          "id": "natal:1",
+          "nivel": 1,
+          "nome": "Ensaio Premium",
+          "inclui": "30 fotos tratadas; 1 fotógrafo; cenário natalino; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; quadro 62x85; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 117000,
+          "parcelas_max": 7
+        },
+        {
+          "id": "natal:2",
+          "nivel": 2,
+          "nome": "Ensaio Completo",
+          "inclui": "25 fotos tratadas; 1 fotógrafo; cenário natalino; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; quadro 30x42; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 87000,
+          "parcelas_max": 6
+        },
+        {
+          "id": "natal:3",
+          "nivel": 3,
+          "nome": "Ensaio Exclusive",
+          "inclui": "20 fotos tratadas; 1 fotógrafo; cenário natalino; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade; caixa com pen drive e 15 fotos reveladas 10x15",
+          "preco_centavos": 58000,
+          "parcelas_max": 4
+        },
+        {
+          "id": "natal:4",
+          "nivel": 4,
+          "nome": "Mini Essencial",
+          "inclui": "15 fotos tratadas; 1 fotógrafo; cenário natalino; tratamento de imagem; tratamento de pele; envio das fotos por link em alta qualidade",
+          "preco_centavos": 38000,
+          "parcelas_max": 3
+        }
+      ],
+      "adicionais": [
+        {
+          "nome": "Foto 10x15",
+          "preco_centavos": 250
+        },
+        {
+          "nome": "Foto 21x30",
+          "preco_centavos": 700
+        },
+        {
+          "nome": "Calendário ímã 21x30",
+          "preco_centavos": 1000
+        },
+        {
+          "nome": "Calendário ímã 15x21",
+          "preco_centavos": 1500
+        },
+        {
+          "nome": "Polaroid",
+          "preco_centavos": 250
+        },
+        {
+          "nome": "Polaroid ímã",
+          "preco_centavos": 300
+        },
+        {
+          "nome": "Chaveiro com foto",
+          "preco_centavos": 1000
+        },
+        {
+          "nome": "Bola de Natal com foto",
+          "preco_centavos": 700
+        },
+        {
+          "nome": "Quadro 12x17",
+          "preco_centavos": 1800
+        },
+        {
+          "nome": "Quadro 23x32",
+          "preco_centavos": 4700
+        },
+        {
+          "nome": "Quadro 30x42",
+          "preco_centavos": 9500
+        },
+        {
+          "nome": "Quadro 42x60",
+          "preco_centavos": 17500
+        },
+        {
+          "nome": "Foto digital extra",
+          "preco_centavos": 1500
+        }
+      ]
+    }
+  ]
+}
