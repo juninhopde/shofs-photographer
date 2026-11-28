@@ -1,11 +1,11 @@
 /* Shofs Photographer — identidade: preto quente, creme, dourado e oliva (do monograma SP).
    Tipografia: serifa elegante nos titulos, sans com tracking largo nos rotulos (como nas propostas), script em palavras-chave. */
 :root {
-  --ink: #14110d; --ink2: #1d1913; --ink3: #2a251d;
-  --cream: #f5efe4; --paper: #fbf8f2; --sand: #e9dfcd;
-  --gold: #c9a45c; --gold-d: #7c6128; --gold-l: #e6cf98;
-  --olive: #3e4a2e; --olive-d: #2b3420;
-  --muted: #675d51; --muted-l: #b9ad9a;
+  --ink: #161514; --ink2: #1f1d1b; --ink3: #2c2926;
+  --cream: #f4f0ea; --paper: #faf8f5; --sand: #ebe4da;
+  --gold: #bfa06a; --gold-d: #7a6236; --gold-l: #e2cfa6;
+  --olive: #2c2926; --olive-d: #1f1d1b;
+  --muted: #67605a; --muted-l: #b9ad9a;
   --line: rgba(20,17,13,.14); --line-l: rgba(245,239,228,.2);
   --wa: #167a43; --wa-d: #105f33;
   --erro: #b3372c;
@@ -397,3 +397,21 @@ section { padding: clamp(64px, 9vw, 130px) 0; position: relative; }
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
   .js .rv { opacity: 1; transform: none; }
 }
+
+/* ---------- tela de envio ---------- */
+.escolha { display: flex; align-items: center; gap: 16px; background: #fff; border: 1.5px solid var(--gold); border-radius: 14px; padding: 16px 18px; margin-bottom: 8px; }
+.escolha > div { flex: 1; min-width: 0; }
+.escolha-rot { display: block; font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold-d); }
+.escolha strong { font-family: var(--f-serif); font-size: 1.5rem; font-weight: 500; }
+.escolha-preco { font-family: var(--f-serif); font-size: 1.5rem; white-space: nowrap; }
+.rot-campo { display: block; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-bottom: 7px; }
+.envio { margin-top: 26px; background: var(--ink); color: var(--cream); border-radius: 16px; padding: 22px; display: grid; gap: 14px; }
+.envio-total { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+.envio-total span { font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-l); }
+.envio-total strong { font-family: var(--f-serif); font-size: 2.4rem; font-weight: 500; color: var(--gold-l); line-height: 1; }
+.envio-total small { width: 100%; color: var(--muted-l); font-size: .88rem; }
+.envio-btn { width: 100%; font-size: .9rem; }
+.envio .erro-msg { color: #ffb3a8; margin: 0; }
+.envio-nota { font-size: .8rem; color: var(--muted-l); margin: 0; }
+.envio-nota .link-btn { color: var(--gold-l); }
+.pkg .pkg-btn.btn-ouro { color: var(--ink); }
