@@ -38,12 +38,16 @@
     if (!s) return null;
     var nomes = ["premium", "completo", "completa", "light", "exclusive", "exclusivo", "mini", "essencial"];
     for (var i = 0; i < nomes.length; i++) if (t.indexOf(nomes[i]) >= 0) {
-      var alvo = nomes[i].replace("exclusivo", "exclusive").replace("completa", "complet");
+      var alvo = nomes[i].replace("exclusivo", "exclusive").replace(/complet[oa]/, "complet");
       for (var k = 0; k < s.pacotes.length; k++) if (norm(s.pacotes[k].nome).indexOf(alvo) >= 0) return s.pacotes[k];
     }
     return null;
   }
-  function fotosDo(p) { for (var i = 0; i < p.itens.length; i++) { var m = /(\d+) fotos/.exec(p.itens[i]); if (m) return m[1]; } return null; }
+  function fotosDo(p) {
+    if (p.itens.some(function (x) { return /sem limite/i.test(x); })) return "sem limite de";
+    for (var i = 0; i < p.itens.length; i++) { if (/10x15|revelad/i.test(p.itens[i])) continue; var m = /(\d+) fotos/.exec(p.itens[i]); if (m) return m[1]; }
+    return null;
+  }
   function lerFaq(texto) {
     var t = " " + norm(texto) + " ", toks = t.trim().split(" ").filter(function (w) { return w.length >= 4; });
     var melhor = null, nota = 0;
@@ -59,6 +63,49 @@
     CAT.servicos.forEach(function (s) { (s.adicionais || []).forEach(function (a) { if (a.id === "foto-extra") fe = a.precoCentavos; if (a.id === "hora-extra") he = a.precoCentavos; }); });
     return txt.replace("{foto_extra}", fe != null ? brl(fe) : "um valor que a Shofs te passa").replace("{hora_extra}", he != null ? brl(he) : "um valor que a Shofs te passa");
   }
+
+
+  /* glossario dos itens que aparecem nos pacotes (PDFs) + em quais pacotes cada item vem */
+  var GLOSSARIO = [
+    { re: /teaser|video|filmagem|filme/, item: /teaser/i, nome: "Teaser", txt: "O teaser é um vídeo curtinho com os melhores momentos, ótimo para postar e guardar." },
+    { re: /quadro|62x85|30x42/, item: /quadro/i, nome: "Quadro", txt: "É um quadro impresso com a foto que você mais amar, para decorar a casa (62x85 na maioria dos pacotes)." },
+    { re: /pen ?drive|caixa/, item: /pen drive/i, nome: "Caixa com pen drive", txt: "Suas fotos vêm num pen drive dentro de uma caixinha personalizada, lindo para guardar ou presentear." },
+    { re: /revelad|impressas|10x15/, item: /revelad|10x15/i, nome: "Fotos reveladas", txt: "São fotos impressas em papel fotográfico (10x15), além das digitais." },
+    { re: /making ?of|making off|preparacao|se arrumando/, item: /making of/i, nome: "Making of", txt: "É a cobertura da preparação: os momentos se arrumando antes da cerimônia ou da festa." },
+    { re: /pre ?wedding/, item: /pré-wedding/i, nome: "Ensaio pré-wedding", txt: "É um ensaio do casal antes do grande dia, ótimo para conhecer a Shofs e usar as fotos em convites e telão." },
+    { re: /pos ?wedding|pos ?civil|padrinhos/, item: /pós-wedding|pós-civil/i, nome: "Ensaio pós-cerimônia", txt: "É um ensaio rapidinho logo depois da cerimônia, com os noivos (e, conforme o pacote, padrinhos)." },
+    { re: /auxiliar|segundo fotografo|2 fotografos|dois fotografos/, item: /auxiliar|2 fotógrafos/i, nome: "Equipe extra", txt: "Nos pacotes maiores a Shofs leva fotógrafo auxiliar ou segundo fotógrafo, para não perder nenhum ângulo." },
+    { re: /tratamento de pele|pele|retoque/, item: /pele/i, nome: "Tratamento de pele", txt: "É a edição cuidadosa da pele, natural e sem exageros, além do tratamento de cor e luz." },
+    { re: /sem limite|limite de fotos|quantas fotos na festa|ilimitad/, item: /sem limite/i, nome: "Sem limite de fotos", txt: "Na cobertura de festa você recebe todas as fotos boas do evento, sem um número máximo." },
+    { re: /wrap|roupinha|acessorio|cenario/, item: /wraps|roupinha|cenário/i, nome: "Roupinhas e cenários", txt: "No newborn e no smash a Shofs já tem roupinhas, wraps, acessórios e cenários; você não precisa levar nada disso." },
+    { re: /horas de cobertura|quantas horas|duracao da festa|4 horas|3 horas/, item: /horas/i, nome: "Duração da cobertura", txt: "Cada pacote de festa tem um tempo de cobertura (3 ou 4 horas). Se passar, dá para contratar hora extra." },
+    { re: /externo|ao ar livre|parque|fazenda/, item: /externo/i, nome: "Ensaio externo", txt: "Os pacotes maiores de ensaio podem ser em studio ou externo; os mais simples são em studio." }
+  ];
+  function glossario(t, s) {
+    for (var i = 0; i < GLOSSARIO.length; i++) {
+      var g = GLOSSARIO[i]; if (!g.re.test(t)) continue;
+      var txt = g.txt;
+      if (s) {
+        var comItem = s.pacotes.filter(function (p) { return p.itens.some(function (x) { return g.item.test(x); }); }).map(function (p) { return p.nome; });
+        if (comItem.length) txt += "\n\nEm " + s.nome + ", vem em: " + comItem.join(", ") + ".";
+        else {
+          var outros = CAT.servicos.filter(function (x) { return x.pacotes.some(function (p) { return p.itens.some(function (y) { return g.item.test(y); }); }); }).map(function (x) { return x.nome; }).slice(0, 5);
+          txt += "\n\nEm " + s.nome + " esse item não vem nos pacotes" + (outros.length ? "; ele aparece em: " + outros.join(", ") + "." : ".") + " Se quiser incluir, a Shofs avalia com você.";
+        }
+      } else txt += "\n\nMe conta qual fotografia você quer que eu te digo em quais pacotes vem 😊";
+      return txt;
+    }
+    return null;
+  }
+  function comparar(t, s) {
+    if (!s) return null;
+    var ord = s.pacotes.slice().sort(function (a, b) { return a.precoCentavos - b.precoCentavos; });
+    if (/mais barato|mais em conta|menor preco|mais simples|basico|economico/.test(t)) { var p = ord[0]; return "O mais em conta de " + s.nome + " é o " + p.nome + ", por " + brl(p.precoCentavos) + ":\n• " + p.itens.join("\n• "); }
+    if (/mais completo|melhor pacote|mais caro|top|premium de verdade|com tudo/.test(t)) { var q = ord[ord.length - 1]; return "O mais completo de " + s.nome + " é o " + q.nome + ", por " + brl(q.precoCentavos) + ":\n• " + q.itens.join("\n• "); }
+    if (/mais fotos|maior quantidade/.test(t)) { var mx = s.pacotes.slice().sort(function (a, b) { return (+fotosDo(b) || 0) - (+fotosDo(a) || 0); })[0]; return "Em " + s.nome + ", o " + mx.nome + " é o que tem mais fotos" + (fotosDo(mx) ? " (" + fotosDo(mx) + ")" : "") + ", por " + brl(mx.precoCentavos) + "."; }
+    return null;
+  }
+  var BIO = "A Shofs Piskorski tem mais de 10 anos de experiência na fotografia e é especialista em eternizar momentos únicos, de casamentos e aniversários a ensaios e eventos corporativos. O trabalho dela é sensível e natural: cada clique para transmitir sentimentos de verdade 💛 O studio fica no Jardim Europa, em Bragança Paulista, e o Instagram é @" + (D.instagram || "shofs_photographer") + ".";
 
   /* ---------------------------------------------------------------- resposta */
   function responder(texto) {
@@ -118,8 +165,13 @@
       var ads = (s.adicionais || []).map(function (a) { return a.nome + ": " + brl(a.precoCentavos) + (a.unidade === "hora" ? " por hora" : a.unidade === "foto" ? " por foto" : ""); });
       return { _i: "extras", resposta: ads.length ? "Em " + s.nome + " você pode adicionar:\n" + ads.join("\n") + "\n\nDá pra escolher a quantidade direto no orçamento 😉" : "Para " + s.nome + " os extras são combinados com a Shofs.", acoes: [A_ORC(s.id)] };
     }
-    if (s && p && (querItens || querPreco || /\b(premium|completo|completa|light|exclusive|exclusivo|mini|essencial)\b/.test(t))) {
-      return { _i: "pacote", resposta: um(["Claro!", "Com certeza!", "Vamos lá!"]) + " O " + p.nome + " de " + s.nome + " sai por " + brl(p.precoCentavos) + " e inclui:\n• " + p.itens.join("\n• ") + (D.flags && D.flags.pixAvista ? "\n\nNo PIX à vista tem " + D.flags.pixPercentual + "% de desconto no valor do pacote 😊" : ""), acoes: [A_ORC(s.id)] };
+    if (/(quem e a shofs|quem e ela|sobre a shofs|sobre a fotografa|experiencia|quanto tempo de (fotografia|carreira)|ha quanto tempo|e boa|portfolio|trabalho dela|instagram)/.test(t))
+      return { _i: "bio", resposta: BIO, acoes: [{ tipo: "whatsapp", rotulo: "Falar com a Shofs", url: wa() }] };
+    var cmp = comparar(t, s); if (cmp) return { _i: "comparar2", resposta: cmp, acoes: [A_ORC(s.id)] };
+    var gl = !querPreco ? glossario(t, s) : null; if (gl && !(p && querItens)) return { _i: "glossario", resposta: gl, acoes: [A_ORC(memo.servico)] };
+    var comparando = /(diferenca|compara|quais pacotes|os pacotes|todos os pacotes|qual pacote|recomenda|indica)/.test(t);
+    if (s && p && !comparando && (querItens || querPreco || /\b(premium|completo|completa|light|exclusive|exclusivo|mini|essencial)\b/.test(t))) {
+      return { _i: "pacote", resposta: um(["Claro!", "Com certeza!", "Vamos lá!"]) + " O pacote " + p.nome + " de " + s.nome + " sai por " + brl(p.precoCentavos) + " e inclui:\n• " + p.itens.join("\n• ") + (D.flags && D.flags.pixAvista ? "\n\nNo PIX à vista tem " + D.flags.pixPercentual + "% de desconto no valor do pacote 😊" : ""), acoes: [A_ORC(s.id)] };
     }
     if (s && querItens) {
       var lin = s.pacotes.map(function (x) { var f = fotosDo(x); return "• " + x.nome + " (" + brl(x.precoCentavos) + ")" + (f ? ": " + f + " fotos" : ": " + x.itens[0].toLowerCase()); });
