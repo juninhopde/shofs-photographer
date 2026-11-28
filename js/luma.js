@@ -146,7 +146,7 @@
     return fetch(base + "/api/site/chat", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(corpo), signal: ctrl ? ctrl.signal : undefined, credentials: "omit", mode: "cors" })
       .then(function (r) { clearTimeout(to); if (!r.ok) throw new Error("http " + r.status); return r.json(); })
       .then(function (j) { if (!j || typeof j.resposta !== "string" || !j.resposta.trim()) throw new Error("resposta vazia"); var r = { resposta: j.resposta.slice(0, 1500), acoes: acoesDe(j.acoes), origem: j.origem || "ia" };
-        if (r.origem === "contingencia") return respostaLocal(texto);  // a IA nao pode agora: o FAQ local responde melhor que o aviso generico
+        if (r.origem !== "ia") return respostaLocal(texto);  // so a resposta da IA de verdade vale; FAQ/contingencia do servidor perdem para o cerebro local  // a IA nao pode agora: o FAQ local responde melhor que o aviso generico
         return r; });
   }
 
