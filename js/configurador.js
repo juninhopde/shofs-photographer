@@ -22,6 +22,8 @@
     return e;
   }
 
+  function rastro(t, n, v, x) { try { if (window.Rastreio) window.Rastreio.evento(t, n, v, x); } catch (e) { } } // estatistica anonima (so com OK de cookies)
+
   function novo() { return { passo: 1, servico: null, pacote: null, aba: "ensaios", add: {}, fora: false, d: { nome: "", local: "", data: "", obs: "" } }; }
   var ST = novo(), ERRO = "";
   try {
@@ -85,7 +87,7 @@
   }
   function escolheServico(id, semRolar) {
     var s = S.servico(id); if (!s) return;
-    if (ST.servico !== id) { ST.servico = id; ST.pacote = null; ST.add = {}; ST.d.local = ""; }
+    if (ST.servico !== id) { ST.servico = id; ST.pacote = null; ST.add = {}; ST.d.local = ""; rastro("orc_serv", id); }
     ST.aba = s.categoria; ST.passo = 2; render(); salva(); if (!semRolar) rolaTopo();
   }
 
@@ -114,7 +116,7 @@
     return box;
   }
   function escolhePacote(id) {
-    ST.pacote = id; var p = pkg();
+    ST.pacote = id; var p = pkg(); rastro("orc_pac", id, null, { serv: ST.servico });
     if (p.local === "studio") ST.d.local = STUDIO; else if (p.local === "evento" ? LOCAIS.indexOf(ST.d.local) >= 0 : LOCAIS.indexOf(ST.d.local) < 0) ST.d.local = "";
     ir(3);
   }
@@ -188,8 +190,12 @@
   function enviar(ev) {
     var e = valida(); if (e) { ev.preventDefault(); mostraErro(e); return; }
     atualizaEnvio(); S.toast("Abrindo o WhatsApp da Shofs… é só tocar em enviar.");
+    var cq = calc(); // quem pediu cotacao: pacote, total e quantos adicionais (sem nome, telefone ou texto)
+    rastro("orc_env", ST.servico, cq ? cq.total : null, { serv: ST.servico, pac: ST.pacote, add: cq ? cq.linhas.length : 0, fora: ST.fora ? 1 : 0 });
+    if (window.Rastreio && window.Rastreio.agora) window.Rastreio.agora(); // a pessoa vai sair para o WhatsApp: envia ja
   }
   function copia(texto) {
+    rastro("orc_copiar", ST.pacote);
     function alt() { var t = h("textarea", { style: "position:fixed;opacity:0" }, [texto]); document.body.appendChild(t); t.select(); try { document.execCommand("copy"); S.toast("Resumo copiado!"); } catch (e) { } t.remove(); }
     if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(texto).then(function () { S.toast("Resumo copiado!"); }, alt); else alt();
   }

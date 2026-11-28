@@ -68,6 +68,7 @@
 
   /* ---------- abrir / fechar ---------- */
   function abrir() {
+    if (!painel.classList.contains("aberta") && window.Rastreio) window.Rastreio.evento("luma_abrir");
     painel.classList.add("aberta"); painel.setAttribute("aria-hidden", "false"); fab.style.display = "none";
     if (!estado.msgs.length) {
       estado.msgs.push({ p: "luma", t: "Oi! Eu sou a Luma, assistente virtual da Shofs Photographer 😊 Posso tirar as suas dúvidas sobre ensaios, eventos, pacotes e como funciona o atendimento. Sobre o que você quer saber?" });
@@ -154,6 +155,7 @@
     if (ocupada) return; texto = String(texto).slice(0, MAX_IN);
     if (!painel.classList.contains("aberta")) abrir();
     estado.msgs.push({ p: "cli", t: texto }); bolha(estado.msgs[estado.msgs.length - 1]); salva();
+    if (window.Rastreio) window.Rastreio.evento("luma_msg"); // so conta a pergunta; o texto nunca e enviado
     var chips = document.getElementById("luma-chips"); if (chips) chips.style.display = "none";
     ocupada = true; digitando(true);
     chamaApi(texto).catch(function () { return respostaLocal(texto); }).then(function (r) {

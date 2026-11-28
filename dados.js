@@ -40,6 +40,8 @@ window.DADOS = {
     // Worker do Cloudflare (Luma com IA + PDFs). O site testa se ele esta no ar: se nao estiver, usa o FAQ local e esconde os PDFs.
     api: "https://shofs-atendente.mariano-contabilidade1993.workers.dev"
   },
+  // Estatisticas do painel da CEO (so com o OK de cookies do visitante; envia para o mesmo Worker em /api/track).
+  rastreio: { ativo: true },
   // Onde ficam publicados os PDFs das propostas (mesmo Worker, rota /propostas/...).
   pdfBase: "https://shofs-atendente.mariano-contabilidade1993.workers.dev",
 

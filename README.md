@@ -33,6 +33,7 @@ Base de estrutura inspirada no site do Rafael Bicudo; identidade, paleta e conte
 - **Deslocamento**: fora de Bragança Paulista e região é "sob consulta", sem valor no total.
 - **Sem faixa de investimento** e **sem depoimentos**: só entram quando a fotógrafa definir as faixas / houver depoimentos reais e autorizados.
 - **Dados do cliente**: não são gravados em servidor. Ficam só na memória do navegador (sessionStorage) até fechar a aba.
+- **Estatísticas (painel da CEO)**: `js/rastreio.js` só liga com o "Aceitar" do aviso de cookies e só se o Worker tiver a coleta no ar (ele testa `POST /api/track`; se não responder, o site nem pede cookies). Respeita "não rastrear". Não envia nome, telefone, IP nem o que a pessoa digita (nem no chat da Luma). O painel privado, protegido por senha, fica em `<Worker>/analytics` (guia em `PROJETO SHOFS/docs/ANALYTICS.md`). Para desligar tudo: `rastreio: { ativo: false }` em `dados.js`.
 
 ## Publicar
 - **Site**: qualquer hospedagem estática (Cloudflare Pages, GitHub Pages, Vercel). Sem build; publique a pasta inteira (exceto `ferramentas/` e `.claude/`, se preferir).
