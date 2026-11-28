@@ -19,7 +19,7 @@
     servico: function (id) { for (var i = 0; i < CAT.servicos.length; i++) if (CAT.servicos[i].id === id) return CAT.servicos[i]; return null; },
     capa: function (id) { return (FOTOS.capas && FOTOS.capas[id]) || null; },
     foto: foto,
-    pdf: function (id) { var p = PDFS[id]; return p && D.pdfBase ? { url: (D.pdfBase || "") + p.url, bytes: p.bytes } : null; },
+    pdf: function (id) { var p = PDFS[id]; return p && D.pdfBase && D._workerOk ? { url: (D.pdfBase || "") + p.url, bytes: p.bytes } : null; },
     waLink: function (texto) { return "https://wa.me/" + D.whatsapp + (texto ? "?text=" + encodeURIComponent(texto) : ""); },
     igLink: function () { return "https://www.instagram.com/" + D.instagram + "/"; },
     toast: function (msg) {
@@ -37,6 +37,17 @@
     menorPreco: function (svc) { var m = Infinity; svc.pacotes.forEach(function (p) { if (p.precoCentavos < m) m = p.precoCentavos; }); return m; },
     esc: function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   };
+
+
+  /* ---------- Worker (Luma com IA e PDFs): sonda uma vez; sem resposta, o site segue so com o FAQ local ---------- */
+  D._workerOk = false;
+  if (D.chat && D.chat.api) {
+    // POST simples sem dados: o Worker responde 400 (mensagem obrigatoria) com CORS liberado so se estiver no ar e se esta origem for permitida.
+    // Nao envia nada de pessoas e nao conta no limite de uso (a validacao vem antes dos contadores).
+    fetch(D.chat.api.replace(/\/$/, "") + "/api/site/chat", { method: "POST", headers: { "content-type": "text/plain" }, body: "{}", credentials: "omit", mode: "cors" })
+      .then(function (r) { D._workerOk = r.status === 400; if (D._workerOk) document.dispatchEvent(new Event("shofs:worker-ok")); })
+      .catch(function () { D._workerOk = false; });
+  }
 
   /* ---------- textos vindos de dados.js ---------- */
   $$("[data-wa]").forEach(function (a) { a.href = S.waLink(D.mensagem && D.mensagem.geral); });

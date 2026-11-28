@@ -112,14 +112,16 @@
     return { resposta: "Não encontrei essa resposta por aqui. Para não te passar nada errado, o melhor é falar direto com a Shofs pelo WhatsApp, ou montar o seu orçamento no site e tirar o restante com ela. 😊", acoes: acoes, origem: "contingencia" };
   }
   function chamaApi(texto) {
-    var base = (D.chat.api || "").replace(/\/$/, ""); if (!base) return Promise.reject(new Error("sem api"));
+    var base = (D.chat.api || "").replace(/\/$/, ""); if (!base || !D._workerOk) return Promise.reject(new Error("api indisponivel"));
     var ctx = window.Orcamento ? window.Orcamento.contexto() : {};
     var hist = estado.msgs.slice(-7, -1).filter(function (m) { return m.t; }).map(function (m) { return { papel: m.p === "cli" ? "cliente" : "luma", texto: String(m.t).slice(0, 600) }; });
     var ctrl = ("AbortController" in window) ? new AbortController() : null, to = setTimeout(function () { if (ctrl) ctrl.abort(); }, TIMEOUT);
     var corpo = { mensagem: texto.slice(0, MAX_IN), historico: hist, sessao: estado.sessao, contexto: { servico: ctx.servico || undefined, pacote: ctx.pacote || undefined } };
     return fetch(base + "/api/site/chat", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(corpo), signal: ctrl ? ctrl.signal : undefined, credentials: "omit", mode: "cors" })
       .then(function (r) { clearTimeout(to); if (!r.ok) throw new Error("http " + r.status); return r.json(); })
-      .then(function (j) { if (!j || typeof j.resposta !== "string" || !j.resposta.trim()) throw new Error("resposta vazia"); return { resposta: j.resposta.slice(0, 1500), acoes: acoesDe(j.acoes), origem: j.origem || "ia" }; });
+      .then(function (j) { if (!j || typeof j.resposta !== "string" || !j.resposta.trim()) throw new Error("resposta vazia"); var r = { resposta: j.resposta.slice(0, 1500), acoes: acoesDe(j.acoes), origem: j.origem || "ia" };
+        if (r.origem === "contingencia") { var loc = respostaLocal(texto); if (loc.origem === "faq") return loc; }  // a IA nao pode agora: o FAQ local responde melhor que o aviso generico
+        return r; });
   }
 
   function pergunta(texto) {

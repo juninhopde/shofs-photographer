@@ -37,13 +37,11 @@ window.DADOS = {
   chat: {
     ativo: true,
     nome: "Luma",
-    // enquanto o Worker nao for publicado, fica vazio: a Luma responde so com o FAQ local (sem chamada de rede).
-    // Apos o deploy do Worker: api: "https://shofs-atendente.mariano-contabilidade1993.workers.dev"
-    api: ""
+    // Worker do Cloudflare (Luma com IA + PDFs). O site testa se ele esta no ar: se nao estiver, usa o FAQ local e esconde os PDFs.
+    api: "https://shofs-atendente.mariano-contabilidade1993.workers.dev"
   },
   // Onde ficam publicados os PDFs das propostas (mesmo Worker, rota /propostas/...).
-  // vazio = nenhum link de PDF aparece. Apos o deploy do Worker: pdfBase: "https://shofs-atendente.mariano-contabilidade1993.workers.dev"
-  pdfBase: "",
+  pdfBase: "https://shofs-atendente.mariano-contabilidade1993.workers.dev",
 
   prazoEntrega: "7 a 15 dias úteis",
 
