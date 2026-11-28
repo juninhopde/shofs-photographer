@@ -51,7 +51,7 @@
       var box = el("div", "luma-acoes");
       m.acoes.forEach(function (a) {
         var node;
-        if (a.tipo === "orcamento") { node = el("button", null, a.rotulo || "Montar meu orçamento"); node.type = "button"; node.addEventListener("click", function () { fechar(); var o = document.getElementById("orcamento"); if (o) o.scrollIntoView({ behavior: "smooth" }); }); }
+        if (a.tipo === "orcamento") { node = el("button", null, a.rotulo || "Montar meu orçamento"); node.type = "button"; node.addEventListener("click", function () { fechar(); if (a.servico && window.Orcamento) window.Orcamento.abrir(a.servico); else { var o = document.getElementById("orcamento"); if (o) o.scrollIntoView({ behavior: "smooth" }); } }); }
         else { node = el("a", a.tipo === "whatsapp" ? "prim" : null, a.rotulo || (a.tipo === "pdf" ? "Ver proposta em PDF" : "Falar no WhatsApp")); node.href = a.url; node.target = "_blank"; node.rel = "noopener"; }
         box.appendChild(node);
       });
@@ -122,6 +122,7 @@
     return null;
   }
   function respostaLocal(texto) {
+    if (window.LumaLocal) return window.LumaLocal.responder(texto);
     var especial = respostaIdentidade(texto) || respostaPreco(texto); if (especial) return especial;
 
     var t = " " + norm(texto) + " ", toks = t.trim().split(" ").filter(function (w) { return w.length >= 4; });
@@ -145,7 +146,7 @@
     return fetch(base + "/api/site/chat", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(corpo), signal: ctrl ? ctrl.signal : undefined, credentials: "omit", mode: "cors" })
       .then(function (r) { clearTimeout(to); if (!r.ok) throw new Error("http " + r.status); return r.json(); })
       .then(function (j) { if (!j || typeof j.resposta !== "string" || !j.resposta.trim()) throw new Error("resposta vazia"); var r = { resposta: j.resposta.slice(0, 1500), acoes: acoesDe(j.acoes), origem: j.origem || "ia" };
-        if (r.origem === "contingencia") { var loc = respostaLocal(texto); if (loc.origem === "faq") return loc; }  // a IA nao pode agora: o FAQ local responde melhor que o aviso generico
+        if (r.origem === "contingencia") return respostaLocal(texto);  // a IA nao pode agora: o FAQ local responde melhor que o aviso generico
         return r; });
   }
 
