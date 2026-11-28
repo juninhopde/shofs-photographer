@@ -98,7 +98,32 @@
     return out;
   }
   function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim(); }
+  /* precos direto do catalogo (gerado dos PDFs): responde "quanto custa X" sem depender da IA */
+  var APELIDOS = [["ensaio-casal", ["casal", "namorados", "noivos"]], ["ensaio-familia", ["familia"]], ["newborn", ["newborn", "recem nascido", "recem-nascido"]],
+    ["smash-the-cake", ["smash"]], ["ensaio-infantil", ["infantil", "crianca"]], ["ensaio-aniversario", ["ensaio de aniversario"]], ["ensaio-corporativo-feminino", ["corporativo feminino"]],
+    ["ensaio-corporativo-masculino", ["corporativo masculino", "corporativo"]], ["ensaio-sensual", ["sensual", "boudoir"]], ["natal", ["natal"]], ["cha-revelacao", ["cha revelacao", "revelacao"]],
+    ["cha-bebe-fraldas", ["cha de bebe", "cha de fraldas", "fraldas"]], ["casamento-civil", ["civil"]], ["debutante", ["debutante", "15 anos", "quinze anos"]],
+    ["aniversario-infantil", ["aniversario infantil", "festa infantil"]], ["casamento", ["casamento", "wedding"]], ["eventos", ["evento", "festa"]]];
+  function respostaPreco(texto) {
+    var t = norm(texto); if (!/(custa|preco|valor|quanto|investimento|tabela)/.test(t) || /(quanto tempo|dura|demora|prazo|horas|quantas fotos|quantas pessoas|quantas trocas)/.test(t)) return null;
+    var CAT = window.CATALOGO; if (!CAT) return null;
+    for (var i = 0; i < APELIDOS.length; i++) {
+      var ok = APELIDOS[i][1].some(function (a) { return t.indexOf(norm(a)) >= 0; }); if (!ok) continue;
+      var s = SHOFS.servico(APELIDOS[i][0]); if (!s) continue;
+      var lista = s.pacotes.map(function (p) { return p.nome + ": " + brl(p.precoCentavos); }).join("; ");
+      return { resposta: s.nome + " (tabela " + (D.anoTabela || "") + "): " + lista + ". No orçamento do site você vê o que cada pacote inclui e o total com adicionais 😊", acoes: [{ tipo: "orcamento", rotulo: "Montar meu orçamento" }], origem: "faq" };
+    }
+    return { resposta: "Os valores variam por tipo de fotografia e pacote. Me conta qual você quer (casal, família, newborn, casamento, debutante…) que eu te passo, ou veja tudo no orçamento do site 😊", acoes: [{ tipo: "orcamento", rotulo: "Montar meu orçamento" }], origem: "faq" };
+  }
+  function respostaIdentidade(texto) {
+    var t = norm(texto);
+    if (/(voce e|vc e|e uma) (pessoa|humana|robo|ia|real|bot)|pessoa de verdade|falando com (uma pessoa|robo|humano)/.test(t))
+      return { resposta: "Sou a Luma, a assistente virtual da Shofs Photographer 😊 Tiro dúvidas sobre ensaios, eventos e pacotes. Para fechar data e contrato, você fala direto com a Shofs pelo WhatsApp.", acoes: [{ tipo: "whatsapp", rotulo: "Falar com a Shofs", url: S.waLink(D.mensagem && D.mensagem.geral) }], origem: "faq" };
+    return null;
+  }
   function respostaLocal(texto) {
+    var especial = respostaIdentidade(texto) || respostaPreco(texto); if (especial) return especial;
+
     var t = " " + norm(texto) + " ", toks = t.trim().split(" ").filter(function (w) { return w.length >= 4; });
     var melhor = null, nota = 0;
     (D.faq || []).forEach(function (f) {

@@ -75,7 +75,7 @@ window.DADOS = {
       k: ["escolher", "selecao", "selecionar", "extra", "extras", "quantidade", "quantas", "foto extra", "todas"] },
     { q: "Quanto tempo dura o ensaio?",
       a: "A sessão costuma durar de 1h a 1h30. Como você escolhe as fotos no fim, o ideal é reservar de 2h a 2h30 na agenda, para fazer tudo com calma.",
-      k: ["duracao", "dura", "tempo", "horas", "sessao", "ensaio", "demora"] },
+      k: ["duracao", "dura", "quanto tempo", "horas", "sessao", "demora"] },
     { top: true, q: "O ensaio é em estúdio ou externo?",
       a: "Depende do pacote: os pacotes de ensaio podem ser em studio ou externo, e o mais simples (Mini Essencial/Essencial) é em studio. O studio fica no Jardim Europa, em Bragança Paulista. Você também pode sugerir o local; a Shofs indica cenários que já conhece bem.",
       k: ["estudio", "studio", "externo", "local", "onde", "lugar", "cenario", "fica", "endereco"] },
