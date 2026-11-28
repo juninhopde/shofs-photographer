@@ -3,6 +3,8 @@
 Site estático (HTML, CSS e JavaScript puros, sem build), com portfólio, **configurador de orçamento** e a **Luma**, assistente virtual de dúvidas.
 Base de estrutura inspirada no site do Rafael Bicudo; identidade, paleta e conteúdo são da Shofs.
 
+**Site no ar:** https://shofs-photographer.vercel.app (Vercel, publicado a partir deste repositório)
+
 ## Como o cliente usa
 1. Vê o portfólio e entra no orçamento, em **3 etapas**: **1) fotografia → 2) pacote e adicionais → 3) seus dados**.
 2. O total estimado é calculado na hora (pacote + adicionais com preço cadastrado) e fica sempre visível no resumo.
