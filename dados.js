@@ -54,6 +54,9 @@ window.DADOS = {
   /* Perguntas frequentes. Respostas escritas a partir do que a fotografa informou (politicas e FAQ do atendente).
      Marcadores: {foto_extra} e {hora_extra} viram o valor do catalogo. "k" = palavras-chave da busca local da Luma. */
   faq: [
+    { q: "Quais pacotes existem?",
+      a: "Cada tipo de fotografia tem de 3 a 4 pacotes, do mais simples ao mais completo (nos ensaios, por exemplo: Mini Essencial, Exclusive, Completo e Premium). No orçamento do site você vê o que cada pacote inclui e o valor, e também pode abrir a proposta em PDF de cada serviço.",
+      k: ["pacote", "pacotes", "existem", "opcoes", "tipos", "servicos", "ensaios", "quais", "planos"] },
     { top: true, q: "Como faço para reservar a minha data?",
       a: "A data fica reservada quando o contrato é fechado e o pagamento inicial é feito. O contrato é obrigatório e pode ser assinado de forma digital ou presencial, no escritório. Antes disso, a Shofs confirma a disponibilidade da data com você pelo WhatsApp.",
       k: ["reservar", "reserva", "data", "agendar", "agenda", "contrato", "sinal", "disponibilidade", "disponivel"] },
