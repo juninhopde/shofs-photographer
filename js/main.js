@@ -19,7 +19,7 @@
     servico: function (id) { for (var i = 0; i < CAT.servicos.length; i++) if (CAT.servicos[i].id === id) return CAT.servicos[i]; return null; },
     capa: function (id) { return (FOTOS.capas && FOTOS.capas[id]) || null; },
     foto: foto,
-    pdf: function (id) { var p = PDFS[id]; return p ? { url: (D.pdfBase || "") + p.url, bytes: p.bytes } : null; },
+    pdf: function (id) { var p = PDFS[id]; return p && D.pdfBase ? { url: (D.pdfBase || "") + p.url, bytes: p.bytes } : null; },
     waLink: function (texto) { return "https://wa.me/" + D.whatsapp + (texto ? "?text=" + encodeURIComponent(texto) : ""); },
     igLink: function () { return "https://www.instagram.com/" + D.instagram + "/"; },
     toast: function (msg) {

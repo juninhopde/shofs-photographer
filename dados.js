@@ -37,10 +37,13 @@ window.DADOS = {
   chat: {
     ativo: true,
     nome: "Luma",
-    api: "https://shofs-atendente.mariano-contabilidade1993.workers.dev"
+    // enquanto o Worker nao for publicado, fica vazio: a Luma responde so com o FAQ local (sem chamada de rede).
+    // Apos o deploy do Worker: api: "https://shofs-atendente.mariano-contabilidade1993.workers.dev"
+    api: ""
   },
   // Onde ficam publicados os PDFs das propostas (mesmo Worker, rota /propostas/...).
-  pdfBase: "https://shofs-atendente.mariano-contabilidade1993.workers.dev",
+  // vazio = nenhum link de PDF aparece. Apos o deploy do Worker: pdfBase: "https://shofs-atendente.mariano-contabilidade1993.workers.dev"
+  pdfBase: "",
 
   prazoEntrega: "7 a 15 dias úteis",
 
