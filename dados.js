@@ -13,7 +13,7 @@ window.DADOS = {
   // WhatsApp da fotografa (formato internacional, so digitos). Recebe o orcamento pronto.
   whatsapp: "5511995818206",
   whatsappExibicao: "(11) 99581-8206",
-  instagram: "shofs_photographer",
+  instagram: "spfotografia__",
   cidade: "Bragança Paulista",
   localExibicao: "Jardim Europa, Bragança Paulista – SP",
 

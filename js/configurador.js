@@ -132,7 +132,7 @@
   function etapa3() {
     var s = svc(), p = pkg(), c = calc(), d = ST.d, box = h("div");
     box.appendChild(h("h3", { class: "cfg-tit", text: "Revise e envie" }));
-    box.appendChild(h("p", { class: "cfg-sub", text: "Confira o resumo, escreva o seu nome e toque em enviar: a Shofs recebe tudo pronto no WhatsApp." }));
+    box.appendChild(h("p", { class: "cfg-sub", text: "Confira o resumo e envie pelo WhatsApp. Se informar uma data, a mensagem incluirá uma prévia para a fotógrafa revisar e salvar na Agenda Google." }));
     // resumo escolhido
     box.appendChild(h("div", { class: "escolha" }, [
       h("div", null, [h("span", { class: "escolha-rot", text: s.nome }), h("strong", { text: p.nome })]),
@@ -174,7 +174,7 @@
       h("div", { class: "envio-total" }, [h("span", { text: "Total estimado" }), h("strong", { id: "envio-total", text: brl(c.total) }), c.pix != null ? h("small", { id: "envio-pix", text: "No PIX à vista: " + brl(c.pix) }) : null]),
       h("a", { class: "btn btn-wa btn-lg envio-btn", id: "envio-btn", href: "#", target: "_blank", rel: "noopener", onclick: enviar }, [icoWa(), "Enviar orçamento pelo WhatsApp"]),
       h("p", { class: "erro-msg", id: "erro-envio", role: "alert", text: ERRO }),
-      h("p", { class: "envio-nota" }, ["Abre o WhatsApp da Shofs com o resumo pronto; o envio só acontece quando você tocar em enviar. Nada é gravado no site. ",
+      h("p", { class: "envio-nota" }, ["Abre o WhatsApp da Shofs com o resumo pronto; o envio só acontece quando você tocar em enviar. A prévia não reserva a data: a fotógrafa revisa e salva o evento na própria Agenda Google. Nada é gravado no site. ",
         h("button", { type: "button", class: "link-btn", onclick: function () { if (!valida()) copia(mensagem()); else mostraErro(valida()); } }, ["Copiar resumo"])])]);
     box.appendChild(envio);
     setTimeout(atualizaEnvio, 0);
@@ -203,6 +203,17 @@
   /* mensagem para a fotografa */
   function limpa(t, max) { return String(t || "").replace(/[\u0000-\u001f\u007f]/g, " ").replace(/\s{2,}/g, " ").trim().slice(0, max || 200); }
   function dataBR(iso) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || ""); if (!m) return ""; var dias = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"]; return m[3] + "/" + m[2] + "/" + m[1] + " (" + dias[new Date(+m[1], +m[2] - 1, +m[3]).getDay()] + ")"; }
+  function linkPreviaAgenda() {
+    if (!ST.d.data) return "";
+    var s = svc(), p = pkg(), d = ST.d, proximo = new Date(d.data + "T12:00:00");
+    proximo.setDate(proximo.getDate() + 1);
+    var fim = proximo.getFullYear() + ("0" + (proximo.getMonth() + 1)).slice(-2) + ("0" + proximo.getDate()).slice(-2);
+    var inicio = d.data.replace(/-/g, "");
+    var titulo = "PRÉVIA · Confirmar com a fotógrafa · " + (s ? s.nome : "Ensaio") + (p ? " · " + p.nome : "");
+    var detalhes = ["Pedido recebido pelo site Shofs Photographer.", "Cliente: " + limpa(d.nome, 80), "Serviço: " + (s ? s.nome : ""), "Pacote: " + (p ? p.nome : ""), "Horário ainda não definido; confirmar com a fotógrafa.", "Esta é apenas uma prévia, não confirma nem reserva a data."].join("\n");
+    var local = p && p.local === "studio" ? STUDIO : limpa(d.local, 120);
+    return "https://calendar.google.com/calendar/r/eventedit?action=TEMPLATE&dates=" + inicio + "/" + fim + "&text=" + encodeURIComponent(titulo) + "&details=" + encodeURIComponent(detalhes) + (local ? "&location=" + encodeURIComponent(local) : "");
+  }
   function mensagem() {
     var s = svc(), p = pkg(), c = calc(), d = ST.d, L = [];
     L.push("Olá, Shofs! 📸 Montei meu orçamento pelo site:", "");
@@ -217,6 +228,8 @@
     if (ST.fora) L.push("Fora de Bragança Paulista e região (deslocamento a combinar)");
     var obs = limpa(d.obs, 400); if (obs) L.push("Obs.: " + obs);
     L.push("", "Pode me confirmar a disponibilidade? Obrigado(a)!");
+    var agenda = linkPreviaAgenda();
+    if (agenda) L.push("", "Prévia para a fotógrafa adicionar à Agenda Google (ela pode revisar e salvar):", agenda, "_Horário a combinar. A data só fica reservada após confirmação, contrato e pagamento inicial._");
     L.push("_Valores da tabela " + D.anoTabela + ", sujeitos à confirmação._");
     return L.join("\n");
   }
