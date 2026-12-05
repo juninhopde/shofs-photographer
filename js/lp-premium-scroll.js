@@ -31,9 +31,10 @@
       ScrollTrigger.getAll().forEach(function (trigger) { trigger.kill(); });
     }
     if (gsap && gsap.set) {
-      gsap.set(["#hero-bg", ".sobre-foto .moldura", "#final-bg"].concat(fotos), {
-        clearProps: "all"
+      gsap.set(["#hero-bg", ".sobre-foto .moldura", "#final-bg"], {
+        clearProps: "transform"
       });
+      if (fotos.length) gsap.set(fotos, { clearProps: "opacity,visibility,transform" });
     }
     delete window.lenis;
   }
