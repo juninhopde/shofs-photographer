@@ -6,7 +6,8 @@
   "use strict";
 
   var root = document.documentElement;
-  var reduz = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var mediaMovimento = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+  var reduz = mediaMovimento && mediaMovimento.matches;
   if (reduz) return;
 
   var gsap = window.gsap;
@@ -20,6 +21,22 @@
   var lenis = null;
   var raf = null;
   var observer = null;
+  var fotos = [];
+
+  function limparCamada() {
+    if (observer) observer.disconnect();
+    if (raf) gsap.ticker.remove(raf);
+    if (lenis) lenis.destroy();
+    if (ScrollTrigger && ScrollTrigger.getAll) {
+      ScrollTrigger.getAll().forEach(function (trigger) { trigger.kill(); });
+    }
+    if (gsap && gsap.set) {
+      gsap.set(["#hero-bg", ".sobre-foto .moldura", "#final-bg"].concat(fotos), {
+        clearProps: "all"
+      });
+    }
+    delete window.lenis;
+  }
 
   try {
     gsap.registerPlugin(ScrollTrigger);
@@ -96,7 +113,7 @@
     }
 
     /* Galeria: entradas em pequenos grupos para não animar dezenas de fotos de uma vez. */
-    var fotos = gsap.utils.toArray(".galeria .g-item");
+    fotos = gsap.utils.toArray(".galeria .g-item");
     if (fotos.length) {
       gsap.set(fotos, { autoAlpha: 0, y: 26 });
       ScrollTrigger.batch(fotos, {
@@ -151,17 +168,16 @@
       }
     });
 
-    window.addEventListener("pagehide", function () {
-      if (observer) observer.disconnect();
-      if (raf) gsap.ticker.remove(raf);
-      if (lenis) lenis.destroy();
-      delete window.lenis;
-    }, { once: true });
+    window.addEventListener("pagehide", limparCamada, { once: true });
+    if (mediaMovimento && mediaMovimento.addEventListener) {
+      mediaMovimento.addEventListener("change", function (event) {
+        if (!event.matches) return;
+        limparCamada();
+        root.setAttribute("data-lp-scroll", "reduced");
+      }, { once: true });
+    }
   } catch (error) {
-    if (observer) observer.disconnect();
-    if (raf) gsap.ticker.remove(raf);
-    if (lenis) lenis.destroy();
-    delete window.lenis;
+    limparCamada();
     root.setAttribute("data-lp-scroll", "fallback");
     /* A página permanece funcional com os efeitos CSS/IntersectionObserver de cinema.js. */
     if (window.console && console.warn) console.warn("LP Premium Scroll em modo de segurança:", error);
