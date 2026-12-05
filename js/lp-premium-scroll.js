@@ -132,11 +132,11 @@
     }
 
     observer = new MutationObserver(sincronizaBloqueio);
-    observer.observe(document.body, {
-      subtree: true,
-      childList: true,
-      attributes: true,
-      attributeFilter: ["open", "hidden", "class"]
+    document.querySelectorAll("dialog, .lb, .menu").forEach(function (elemento) {
+      observer.observe(elemento, {
+        attributes: true,
+        attributeFilter: ["open", "hidden", "class"]
+      });
     });
     sincronizaBloqueio();
 
