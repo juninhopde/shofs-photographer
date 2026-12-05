@@ -44,3 +44,8 @@ Base de estrutura inspirada no site do Rafael Bicudo; identidade, paleta e conte
 - Autorização de uso de imagem de clientes e crianças no site (a autorização do Instagram pode não cobrir).
 - A chave do Gemini no Worker é a gratuita: para o público geral, troque por uma chave com faturamento.
 - Testar um orçamento completo no celular.
+
+
+## Camada LP Premium Scroll
+
+A apresentação recebeu uma camada progressiva com GSAP, ScrollTrigger e Lenis, preservando o site estático e os fluxos existentes. O código fica em `js/lp-premium-scroll.js`; as bibliotecas são carregadas de forma opcional via jsDelivr. Se não carregarem, a camada anterior de `cinema.js` continua funcionando. A preferência por movimento reduzido é respeitada. Diagnóstico, referências, decisões e pendências estão em [docs/LP_PREMIUM_SCROLL.md](docs/LP_PREMIUM_SCROLL.md).
