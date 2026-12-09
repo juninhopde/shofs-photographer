@@ -27,7 +27,7 @@ GRUPOS = [
 GRUPO_DE = {c: g[0] for g in GRUPOS for c in g[2]}
 
 # hero e fundo do CTA final (escolha editorial; o manifesto sugeriu o hero, aqui ficam so os de paisagem/entardecer)
-HERO = ["casal-05.webp", "casal-08.webp", "casal-01.webp", "familia-05.webp"]
+HERO = ["casal-09.webp", "casamento-09.webp", "natal-06.webp"]
 FINAL = ["casal-06.webp", "casal-07.webp"]
 EXCLUIR_GALERIA = {"bastidor-01.webp"}  # bastidor so entra se quiser; retrato fica na secao "Sobre"
 

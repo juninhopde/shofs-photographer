@@ -65,6 +65,7 @@
     var imgs = itens.map(function (it, i) {
       var im = new Image(); im.alt = ""; im.decoding = "async";
       if (i > 0) im.loading = "lazy"; else im.fetchPriority = "high";
+      if (it.m && it.w) { im.srcset = foto(it.m) + " " + (it.mw || 720) + "w, " + foto(it.f) + " " + it.w + "w"; im.sizes = "100vw"; }
       im.src = foto(it.f); im.style.objectPosition = it.pos || "50% 40%";
       host.appendChild(im); return im;
     });
@@ -74,7 +75,7 @@
       imgs[atual].classList.remove("on"); atual = (atual + 1) % imgs.length; imgs[atual].classList.add("on");
     }, intervalo || 7000);
   }
-  montaCarrossel($("#hero-bg"), (FOTOS.hero || []).slice(0, 1));
+  montaCarrossel($("#hero-bg"), FOTOS.hero || [], 8500);
   montaCarrossel($("#final-bg"), (FOTOS.final || FOTOS.hero || []).slice(0, 1));
 
   /* ---------- sobre ---------- */
@@ -93,6 +94,7 @@
   function montaGaleria() {
     if (!galeria) return;
     if (!itens.length) { $("#portfolio").hidden = true; return; }
+    var nomes = {}; (FOTOS.categorias || []).forEach(function (c) { nomes[c.id] = c.nome; });
     itens.forEach(function (g, i) {
       var b = el("button", "g-item"); b.type = "button"; b.dataset.cat = g.cat; b.dataset.i = i;
       b.setAttribute("aria-label", "Ampliar foto: " + (g.alt || "portfólio"));
@@ -100,11 +102,10 @@
       if (g.mw && g.mh) { im.width = g.mw; im.height = g.mh; }
       b.appendChild(im);
       var etiqueta = el("span", "g-legenda");
-      etiqueta.appendChild(el("span", "g-legenda-cat", g.cat || "Portfólio"));
+      etiqueta.appendChild(el("span", "g-legenda-cat", nomes[g.cat] || "Portfólio"));
       etiqueta.appendChild(el("span", "g-legenda-acao", "Ver fotografia"));
       b.appendChild(etiqueta); galeria.appendChild(b);
     });
-    var nomes = {}; (FOTOS.categorias || []).forEach(function (c) { nomes[c.id] = c.nome; });
     var presentes = []; itens.forEach(function (g) { if (presentes.indexOf(g.cat) < 0) presentes.push(g.cat); });
     var ordem = (FOTOS.categorias || []).map(function (c) { return c.id; }).filter(function (id) { return presentes.indexOf(id) >= 0; });
     if (ordem.length > 1) {

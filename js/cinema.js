@@ -14,13 +14,24 @@
 
   /* faixa de tela ampla com uma foto que ja existe no site (decorativa: sem texto, escondida de leitores de tela) */
   function faixa() {
-    var alvo = $("#portfolio"), f = FOTOS.hero && FOTOS.hero[1];
+    var alvo = $("#portfolio"), fotos = (FOTOS.hero || []).slice(0, 3);
     var ja = $(".cine-faixa"); if (ja) return ja;
-    if (!alvo || !f || !S.foto) return null;
-    var fig = document.createElement("figure"); fig.className = "cine-faixa"; fig.setAttribute("aria-hidden", "true");
-    var im = new Image(); im.alt = ""; im.decoding = "async"; im.loading = "lazy"; im.src = S.foto(f.f);
-    if (f.pos) im.style.objectPosition = f.pos;
-    fig.appendChild(im); alvo.parentNode.insertBefore(fig, alvo.nextSibling);
+    if (!alvo || !fotos.length || !S.foto) return null;
+    var fig = document.createElement("section"); fig.className = "cine-faixa";
+    fig.setAttribute("aria-label", "Três histórias fotografadas pela Shofs");
+    var grade = document.createElement("div"); grade.className = "cine-faixa-grade";
+    var rotulos = { "natal-06.webp": "Retrato de Natal", "casamento-09.webp": "Ensaio no palacete", "casal-09.webp": "Amor ao entardecer" };
+    fotos.forEach(function (f, i) {
+      var quadro = document.createElement("figure"); quadro.className = "cine-faixa-card";
+      var im = new Image(); im.alt = f.alt || "Fotografia do portfólio Shofs"; im.decoding = "async"; im.loading = "lazy"; im.src = S.foto(f.f);
+      if (f.m && f.w) { im.srcset = S.foto(f.m) + " " + (f.mw || 720) + "w, " + S.foto(f.f) + " " + f.w + "w"; im.sizes = "(max-width: 640px) 100vw, 33.333vw"; }
+      if (f.pos) im.style.objectPosition = f.pos;
+      var legenda = document.createElement("figcaption"); legenda.className = "cine-faixa-legenda";
+      var num = document.createElement("span"); num.className = "cine-faixa-numero"; num.textContent = "0" + (i + 1);
+      var titulo = document.createElement("span"); titulo.className = "cine-faixa-titulo"; titulo.textContent = rotulos[f.f] || "Histórias para guardar";
+      legenda.appendChild(num); legenda.appendChild(titulo); quadro.appendChild(im); quadro.appendChild(legenda); grade.appendChild(quadro);
+    });
+    fig.appendChild(grade); alvo.parentNode.insertBefore(fig, alvo.nextSibling);
     return fig;
   }
 

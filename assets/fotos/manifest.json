@@ -1,26 +1,26 @@
 {
  "versao": 1,
  "gerado_em": "2026-11-27",
- "total_fotos": 88,
- "peso_total_mb": 10.57,
+ "total_fotos": 91,
+ "peso_total_mb": 11.99,
  "notas": [
   "Fotos extraidas dos PDFs de proposta da fotografa; nenhuma foi ampliada (lado maior <= 1800 px, mas muitas fontes tem so 980-1470 px).",
   "categoria: casamento, casal, familia, infantil, newborn, smash, natal, aniversario (ensaio adulto), aniversario-infantil, evento-festa, cha (cha revelacao / cha de bebe), detalhe (doces/bolos), corporativo, debutante, retrato-fotografa, bastidor.",
   "servico: chave do servico da proposta de origem (mesmas chaves de 'capas'); em corporativo separa masculino e feminino.",
   "pos: sugestao de object-position CSS para recortes quadrados/horizontais sem cortar rostos.",
-  "crianca=true tambem foi aplicado as fotos de debutante (adolescentes menores de idade); veja 'obs'.",
+  "Fotografias originais extraidas de propostas; tres imagens adicionais em alta resolucao foram fornecidas pelo cliente. Nenhum original foi ampliado.",
   "sensivel=false em todas: nenhuma foto do ensaio sensual foi mantida (decisao de privacidade).",
   "debutante-03/04 e casamento-07/08 sao recortes de paginas-colagem (largura de origem ~970-1030 px, qualidade 3).",
   "Logos em ../logo/ (monograma SP e 'SHOFS | PHOTOGRAPHER'): so existem rasterizados no PDF (~366x178 px nativos); as versoes sem 'original' no nome foram ampliadas 4-6x com suavizacao do canal alfa."
  ],
  "categorias": {
-  "casamento": 8,
-  "casal": 8,
+  "casamento": 9,
+  "casal": 9,
   "familia": 6,
   "infantil": 7,
   "newborn": 8,
   "smash": 7,
-  "natal": 5,
+  "natal": 6,
   "aniversario": 4,
   "aniversario-infantil": 4,
   "evento-festa": 5,
@@ -32,12 +32,9 @@
   "bastidor": 1
  },
  "hero": [
-  "casal-05.webp",
-  "casal-08.webp",
-  "casal-01.webp",
-  "familia-05.webp",
-  "newborn-01.webp",
-  "natal-01.webp"
+  "casal-09.webp",
+  "casamento-09.webp",
+  "natal-06.webp"
  ],
  "hero_notas": {
   "casal-05.webp": "casal caminhando em campo ao entardecer; ceu/arvores livres no topo e a direita para texto; pos sugerida 50% 33%",
@@ -45,7 +42,10 @@
   "casal-01.webp": "abraco girando em luz dourada; funciona em 16:9 com ceu livre a esquerda; origem 1200 px de largura (macia em telas grandes); pos 43% 26%",
   "familia-05.webp": "familia rindo ao ar livre, tons quentes e verdes; sem espaco vazio (usar overlay escuro); pos 36% 22%",
   "newborn-01.webp": "recem-nascido em touca rosa, fundo laranja quente com area livre a direita; pos 57% 43%",
-  "natal-01.webp": "cenario natalino quente e dourado, nativo 16:9 (1672x941); bom para campanha sazonal de Natal"
+  "natal-01.webp": "cenario natalino quente e dourado, nativo 16:9 (1672x941); bom para campanha sazonal de Natal",
+  "casal-09.webp": "Foto fornecida pelo cliente; casal ao pôr do sol, abertura emocional da página.",
+  "casamento-09.webp": "Foto fornecida pelo cliente; ensaio de duas mulheres diante do palacete, foco arquitetônico e retratos.",
+  "natal-06.webp": "Foto fornecida pelo cliente; retrato natalino com lanterna iluminada, fechamento quente da sequência."
  },
  "capas": {
   "ensaio-casal": "casal-01.webp",
@@ -2369,6 +2369,90 @@
    "resolucao_origem": "1200x800",
    "kb": 22,
    "kb_m": 11
+  },
+  {
+   "arquivo": "natal-06.webp",
+   "arquivo_m": "natal-06-m.webp",
+   "largura": 1770,
+   "altura": 2240,
+   "largura_m": 720,
+   "altura_m": 911,
+   "orientacao": "vertical",
+   "categoria": "natal",
+   "servico": "natal",
+   "tom": "quente",
+   "origem_pdf": "Foto fornecida pelo cliente",
+   "origem_pagina": 0,
+   "tambem_em": [],
+   "qualidade": 5,
+   "sensivel": false,
+   "crianca": false,
+   "pos": "50% 47%",
+   "alt": "Retrato de uma jovem com uma lanterna iluminada em um cenário de Natal com árvore e luzes vermelhas.",
+   "tags": [
+    "foto-cliente",
+    "alta-resolucao"
+   ],
+   "obs": "Luz de Natal",
+   "resolucao_origem": "1770x2240",
+   "kb": 341,
+   "kb_m": 61
+  },
+  {
+   "arquivo": "casamento-09.webp",
+   "arquivo_m": "casamento-09-m.webp",
+   "largura": 1728,
+   "altura": 2266,
+   "largura_m": 720,
+   "altura_m": 944,
+   "orientacao": "vertical",
+   "categoria": "casamento",
+   "servico": "casamento",
+   "tom": "quente",
+   "origem_pdf": "Foto fornecida pelo cliente",
+   "origem_pagina": 0,
+   "tambem_em": [],
+   "qualidade": 5,
+   "sensivel": false,
+   "crianca": false,
+   "pos": "63% 86%",
+   "alt": "Duas mulheres caminham de mãos dadas diante de um palacete, uma delas com um buquê de flores.",
+   "tags": [
+    "foto-cliente",
+    "alta-resolucao"
+   ],
+   "obs": "Ensaio no palacete",
+   "resolucao_origem": "1728x2266",
+   "kb": 494,
+   "kb_m": 107
+  },
+  {
+   "arquivo": "casal-09.webp",
+   "arquivo_m": "casal-09-m.webp",
+   "largura": 1728,
+   "altura": 2312,
+   "largura_m": 720,
+   "altura_m": 963,
+   "orientacao": "vertical",
+   "categoria": "casal",
+   "servico": "ensaio-casal",
+   "tom": "quente",
+   "origem_pdf": "Foto fornecida pelo cliente",
+   "origem_pagina": 0,
+   "tambem_em": [],
+   "qualidade": 5,
+   "sensivel": false,
+   "crianca": false,
+   "pos": "53% 59%",
+   "alt": "Casal abraçado em um jardim ao pôr do sol, com árvores e bandeiras ao fundo.",
+   "tags": [
+    "foto-cliente",
+    "alta-resolucao"
+   ],
+   "obs": "Encontro ao entardecer",
+   "resolucao_origem": "1728x2312",
+   "kb": 366,
+   "kb_m": 90
   }
  ]
 }
