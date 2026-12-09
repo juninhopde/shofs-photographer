@@ -2,7 +2,7 @@
  "versao": 1,
  "gerado_em": "2026-11-27",
  "total_fotos": 91,
- "peso_total_mb": 11.99,
+ "peso_total_mb": 11.14,
  "notas": [
   "Fotos extraidas dos PDFs de proposta da fotografa; nenhuma foi ampliada (lado maior <= 1800 px, mas muitas fontes tem so 980-1470 px).",
   "categoria: casamento, casal, familia, infantil, newborn, smash, natal, aniversario (ensaio adulto), aniversario-infantil, evento-festa, cha (cha revelacao / cha de bebe), detalhe (doces/bolos), corporativo, debutante, retrato-fotografa, bastidor.",
@@ -111,7 +111,7 @@
    "obs": "",
    "resolucao_origem": "1200x1800",
    "kb": 129,
-   "kb_m": 22
+   "kb_m": 18
   },
   {
    "arquivo": "casamento-02.webp",
@@ -138,15 +138,15 @@
    "obs": "",
    "resolucao_origem": "1384x2073",
    "kb": 54,
-   "kb_m": 14
+   "kb_m": 11
   },
   {
    "arquivo": "casamento-03.webp",
    "arquivo_m": "casamento-03-m.webp",
    "largura": 980,
    "altura": 653,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "casamento",
    "servico": "casamento-civil",
@@ -163,7 +163,7 @@
    "obs": "",
    "resolucao_origem": "980x653",
    "kb": 93,
-   "kb_m": 52
+   "kb_m": 34
   },
   {
    "arquivo": "casamento-04.webp",
@@ -188,7 +188,7 @@
    "obs": "",
    "resolucao_origem": "940x1410",
    "kb": 91,
-   "kb_m": 28
+   "kb_m": 22
   },
   {
    "arquivo": "casamento-05.webp",
@@ -213,7 +213,7 @@
    "obs": "",
    "resolucao_origem": "1114x1671",
    "kb": 133,
-   "kb_m": 34
+   "kb_m": 27
   },
   {
    "arquivo": "casamento-06.webp",
@@ -238,15 +238,15 @@
    "obs": "",
    "resolucao_origem": "940x1410",
    "kb": 83,
-   "kb_m": 28
+   "kb_m": 23
   },
   {
    "arquivo": "casamento-07.webp",
    "arquivo_m": "casamento-07-m.webp",
    "largura": 966,
    "altura": 464,
-   "largura_m": 720,
-   "altura_m": 346,
+   "largura_m": 640,
+   "altura_m": 308,
    "orientacao": "horizontal",
    "categoria": "casamento",
    "servico": "casamento",
@@ -263,15 +263,15 @@
    "obs": "recorte de colagem da proposta Wedding Day (972 px de largura)",
    "resolucao_origem": "966x464",
    "kb": 51,
-   "kb_m": 30
+   "kb_m": 20
   },
   {
    "arquivo": "casamento-08.webp",
    "arquivo_m": "casamento-08-m.webp",
    "largura": 966,
    "altura": 445,
-   "largura_m": 720,
-   "altura_m": 332,
+   "largura_m": 640,
+   "altura_m": 295,
    "orientacao": "horizontal",
    "categoria": "casamento",
    "servico": "casamento",
@@ -288,7 +288,7 @@
    "obs": "recorte de colagem da proposta Wedding Day (972 px de largura)",
    "resolucao_origem": "966x445",
    "kb": 78,
-   "kb_m": 42
+   "kb_m": 25
   },
   {
    "arquivo": "casal-01.webp",
@@ -317,7 +317,7 @@
    "obs": "",
    "resolucao_origem": "1306x1960",
    "kb": 102,
-   "kb_m": 27
+   "kb_m": 22
   },
   {
    "arquivo": "casal-02.webp",
@@ -342,7 +342,7 @@
    "obs": "",
    "resolucao_origem": "1200x1800",
    "kb": 40,
-   "kb_m": 10
+   "kb_m": 8
   },
   {
    "arquivo": "casal-03.webp",
@@ -367,7 +367,7 @@
    "obs": "",
    "resolucao_origem": "1200x1800",
    "kb": 103,
-   "kb_m": 26
+   "kb_m": 20
   },
   {
    "arquivo": "casal-04.webp",
@@ -392,15 +392,15 @@
    "obs": "",
    "resolucao_origem": "1306x1960",
    "kb": 146,
-   "kb_m": 36
+   "kb_m": 30
   },
   {
    "arquivo": "casal-05.webp",
    "arquivo_m": "casal-05-m.webp",
    "largura": 1800,
    "altura": 1200,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "casal",
    "servico": "ensaio-casal",
@@ -417,15 +417,15 @@
    "obs": "",
    "resolucao_origem": "1800x1200",
    "kb": 153,
-   "kb_m": 36
+   "kb_m": 23
   },
   {
    "arquivo": "casal-06.webp",
    "arquivo_m": "casal-06-m.webp",
    "largura": 1800,
    "altura": 1200,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "casal",
    "servico": "ensaio-casal",
@@ -442,15 +442,15 @@
    "obs": "",
    "resolucao_origem": "1800x1200",
    "kb": 114,
-   "kb_m": 31
+   "kb_m": 21
   },
   {
    "arquivo": "casal-07.webp",
    "arquivo_m": "casal-07-m.webp",
    "largura": 980,
    "altura": 653,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "casal",
    "servico": "ensaio-casal",
@@ -467,15 +467,15 @@
    "obs": "",
    "resolucao_origem": "980x653",
    "kb": 115,
-   "kb_m": 62
+   "kb_m": 39
   },
   {
    "arquivo": "casal-08.webp",
    "arquivo_m": "casal-08-m.webp",
    "largura": 1800,
    "altura": 1200,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "casal",
    "servico": "ensaio-casal",
@@ -492,7 +492,7 @@
    "obs": "metade inferior quase preta: bom para texto sobreposto",
    "resolucao_origem": "1800x1200",
    "kb": 19,
-   "kb_m": 4
+   "kb_m": 3
   },
   {
    "arquivo": "familia-01.webp",
@@ -520,15 +520,15 @@
    "obs": "original 4000x6000",
    "resolucao_origem": "4000x6000",
    "kb": 105,
-   "kb_m": 24
+   "kb_m": 20
   },
   {
    "arquivo": "familia-02.webp",
    "arquivo_m": "familia-02-m.webp",
    "largura": 1800,
    "altura": 1200,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "familia",
    "servico": "ensaio-familia",
@@ -547,7 +547,7 @@
    "obs": "",
    "resolucao_origem": "1800x1200",
    "kb": 66,
-   "kb_m": 14
+   "kb_m": 9
   },
   {
    "arquivo": "familia-03.webp",
@@ -574,15 +574,15 @@
    "obs": "",
    "resolucao_origem": "1306x1960",
    "kb": 81,
-   "kb_m": 21
+   "kb_m": 16
   },
   {
    "arquivo": "familia-04.webp",
    "arquivo_m": "familia-04-m.webp",
    "largura": 1800,
    "altura": 1200,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "familia",
    "servico": "ensaio-familia",
@@ -599,15 +599,15 @@
    "obs": "",
    "resolucao_origem": "1800x1200",
    "kb": 66,
-   "kb_m": 16
+   "kb_m": 11
   },
   {
    "arquivo": "familia-05.webp",
    "arquivo_m": "familia-05-m.webp",
    "largura": 1800,
    "altura": 1200,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "familia",
    "servico": "ensaio-familia",
@@ -629,15 +629,15 @@
    "obs": "",
    "resolucao_origem": "2449x1633",
    "kb": 132,
-   "kb_m": 33
+   "kb_m": 21
   },
   {
    "arquivo": "familia-06.webp",
    "arquivo_m": "familia-06-m.webp",
    "largura": 1470,
    "altura": 980,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "familia",
    "servico": "ensaio-familia",
@@ -654,7 +654,7 @@
    "obs": "",
    "resolucao_origem": "1470x980",
    "kb": 100,
-   "kb_m": 26
+   "kb_m": 17
   },
   {
    "arquivo": "infantil-01.webp",
@@ -679,7 +679,7 @@
    "obs": "",
    "resolucao_origem": "1306x1960",
    "kb": 165,
-   "kb_m": 38
+   "kb_m": 30
   },
   {
    "arquivo": "infantil-02.webp",
@@ -704,7 +704,7 @@
    "obs": "",
    "resolucao_origem": "1306x1960",
    "kb": 110,
-   "kb_m": 25
+   "kb_m": 18
   },
   {
    "arquivo": "infantil-03.webp",
@@ -729,15 +729,15 @@
    "obs": "",
    "resolucao_origem": "980x1470",
    "kb": 186,
-   "kb_m": 43
+   "kb_m": 34
   },
   {
    "arquivo": "infantil-04.webp",
    "arquivo_m": "infantil-04-m.webp",
    "largura": 1007,
    "altura": 636,
-   "largura_m": 720,
-   "altura_m": 455,
+   "largura_m": 640,
+   "altura_m": 404,
    "orientacao": "horizontal",
    "categoria": "infantil",
    "servico": "ensaio-infantil",
@@ -754,15 +754,15 @@
    "obs": "",
    "resolucao_origem": "1007x636",
    "kb": 64,
-   "kb_m": 34
+   "kb_m": 22
   },
   {
    "arquivo": "infantil-05.webp",
    "arquivo_m": "infantil-05-m.webp",
    "largura": 1800,
    "altura": 1200,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "infantil",
    "servico": "ensaio-infantil",
@@ -782,15 +782,15 @@
    "obs": "",
    "resolucao_origem": "1800x1200",
    "kb": 48,
-   "kb_m": 13
+   "kb_m": 9
   },
   {
    "arquivo": "infantil-06.webp",
    "arquivo_m": "infantil-06-m.webp",
    "largura": 1470,
    "altura": 980,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "infantil",
    "servico": "ensaio-infantil",
@@ -807,15 +807,15 @@
    "obs": "",
    "resolucao_origem": "1470x980",
    "kb": 44,
-   "kb_m": 12
+   "kb_m": 8
   },
   {
    "arquivo": "infantil-07.webp",
    "arquivo_m": "infantil-07-m.webp",
    "largura": 1470,
    "altura": 980,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "infantil",
    "servico": "ensaio-infantil",
@@ -834,15 +834,15 @@
    "obs": "",
    "resolucao_origem": "1470x980",
    "kb": 73,
-   "kb_m": 22
+   "kb_m": 14
   },
   {
    "arquivo": "newborn-01.webp",
    "arquivo_m": "newborn-01-m.webp",
    "largura": 1800,
    "altura": 1200,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "newborn",
    "servico": "newborn",
@@ -861,7 +861,7 @@
    "obs": "",
    "resolucao_origem": "2048x1365",
    "kb": 74,
-   "kb_m": 21
+   "kb_m": 14
   },
   {
    "arquivo": "newborn-02.webp",
@@ -886,15 +886,15 @@
    "obs": "",
    "resolucao_origem": "1306x1960",
    "kb": 40,
-   "kb_m": 9
+   "kb_m": 7
   },
   {
    "arquivo": "newborn-03.webp",
    "arquivo_m": "newborn-03-m.webp",
    "largura": 1470,
    "altura": 980,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "newborn",
    "servico": "newborn",
@@ -911,15 +911,15 @@
    "obs": "",
    "resolucao_origem": "1470x980",
    "kb": 127,
-   "kb_m": 36
+   "kb_m": 22
   },
   {
    "arquivo": "newborn-04.webp",
    "arquivo_m": "newborn-04-m.webp",
    "largura": 1470,
    "altura": 980,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "newborn",
    "servico": "newborn",
@@ -936,15 +936,15 @@
    "obs": "",
    "resolucao_origem": "1470x980",
    "kb": 95,
-   "kb_m": 28
+   "kb_m": 17
   },
   {
    "arquivo": "newborn-05.webp",
    "arquivo_m": "newborn-05-m.webp",
    "largura": 1470,
    "altura": 980,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "newborn",
    "servico": "newborn",
@@ -961,15 +961,15 @@
    "obs": "",
    "resolucao_origem": "1470x980",
    "kb": 127,
-   "kb_m": 40
+   "kb_m": 25
   },
   {
    "arquivo": "newborn-06.webp",
    "arquivo_m": "newborn-06-m.webp",
    "largura": 980,
    "altura": 653,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "newborn",
    "servico": "newborn",
@@ -986,15 +986,15 @@
    "obs": "",
    "resolucao_origem": "980x653",
    "kb": 24,
-   "kb_m": 13
+   "kb_m": 8
   },
   {
    "arquivo": "newborn-07.webp",
    "arquivo_m": "newborn-07-m.webp",
    "largura": 980,
    "altura": 653,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "newborn",
    "servico": "newborn",
@@ -1013,7 +1013,7 @@
    "obs": "",
    "resolucao_origem": "980x653",
    "kb": 18,
-   "kb_m": 10
+   "kb_m": 6
   },
   {
    "arquivo": "newborn-08.webp",
@@ -1040,15 +1040,15 @@
    "obs": "ensaio gestante (sem crianca na foto)",
    "resolucao_origem": "980x1470",
    "kb": 53,
-   "kb_m": 16
+   "kb_m": 13
   },
   {
    "arquivo": "smash-01.webp",
    "arquivo_m": "smash-01-m.webp",
    "largura": 1800,
    "altura": 1200,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "smash",
    "servico": "smash-the-cake",
@@ -1068,15 +1068,15 @@
    "obs": "",
    "resolucao_origem": "2449x1633",
    "kb": 153,
-   "kb_m": 44
+   "kb_m": 30
   },
   {
    "arquivo": "smash-02.webp",
    "arquivo_m": "smash-02-m.webp",
    "largura": 1800,
    "altura": 1200,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "smash",
    "servico": "smash-the-cake",
@@ -1093,15 +1093,15 @@
    "obs": "",
    "resolucao_origem": "2449x1633",
    "kb": 82,
-   "kb_m": 21
+   "kb_m": 14
   },
   {
    "arquivo": "smash-03.webp",
    "arquivo_m": "smash-03-m.webp",
    "largura": 1470,
    "altura": 980,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "smash",
    "servico": "smash-the-cake",
@@ -1118,15 +1118,15 @@
    "obs": "",
    "resolucao_origem": "1470x980",
    "kb": 71,
-   "kb_m": 21
+   "kb_m": 14
   },
   {
    "arquivo": "smash-04.webp",
    "arquivo_m": "smash-04-m.webp",
    "largura": 1470,
    "altura": 980,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "smash",
    "servico": "smash-the-cake",
@@ -1143,7 +1143,7 @@
    "obs": "",
    "resolucao_origem": "1470x980",
    "kb": 97,
-   "kb_m": 37
+   "kb_m": 26
   },
   {
    "arquivo": "smash-05.webp",
@@ -1168,15 +1168,15 @@
    "obs": "",
    "resolucao_origem": "800x1200",
    "kb": 51,
-   "kb_m": 21
+   "kb_m": 17
   },
   {
    "arquivo": "smash-06.webp",
    "arquivo_m": "smash-06-m.webp",
    "largura": 1005,
    "altura": 637,
-   "largura_m": 720,
-   "altura_m": 456,
+   "largura_m": 640,
+   "altura_m": 405,
    "orientacao": "horizontal",
    "categoria": "smash",
    "servico": "smash-the-cake",
@@ -1193,7 +1193,7 @@
    "obs": "",
    "resolucao_origem": "1005x637",
    "kb": 55,
-   "kb_m": 30
+   "kb_m": 20
   },
   {
    "arquivo": "smash-07.webp",
@@ -1218,15 +1218,15 @@
    "obs": "",
    "resolucao_origem": "980x1470",
    "kb": 49,
-   "kb_m": 17
+   "kb_m": 14
   },
   {
    "arquivo": "natal-01.webp",
    "arquivo_m": "natal-01-m.webp",
    "largura": 1672,
    "altura": 941,
-   "largura_m": 720,
-   "altura_m": 405,
+   "largura_m": 640,
+   "altura_m": 360,
    "orientacao": "horizontal",
    "categoria": "natal",
    "servico": "natal",
@@ -1245,15 +1245,15 @@
    "obs": "",
    "resolucao_origem": "1672x941",
    "kb": 195,
-   "kb_m": 57
+   "kb_m": 36
   },
   {
    "arquivo": "natal-02.webp",
    "arquivo_m": "natal-02-m.webp",
    "largura": 1171,
    "altura": 659,
-   "largura_m": 720,
-   "altura_m": 405,
+   "largura_m": 640,
+   "altura_m": 360,
    "orientacao": "horizontal",
    "categoria": "natal",
    "servico": "natal",
@@ -1270,15 +1270,15 @@
    "obs": "",
    "resolucao_origem": "1171x659",
    "kb": 145,
-   "kb_m": 62
+   "kb_m": 39
   },
   {
    "arquivo": "natal-03.webp",
    "arquivo_m": "natal-03-m.webp",
    "largura": 1505,
    "altura": 847,
-   "largura_m": 720,
-   "altura_m": 405,
+   "largura_m": 640,
+   "altura_m": 360,
    "orientacao": "horizontal",
    "categoria": "natal",
    "servico": "natal",
@@ -1295,15 +1295,15 @@
    "obs": "",
    "resolucao_origem": "1505x847",
    "kb": 173,
-   "kb_m": 58
+   "kb_m": 37
   },
   {
    "arquivo": "natal-04.webp",
    "arquivo_m": "natal-04-m.webp",
    "largura": 1200,
    "altura": 900,
-   "largura_m": 720,
-   "altura_m": 540,
+   "largura_m": 640,
+   "altura_m": 480,
    "orientacao": "horizontal",
    "categoria": "natal",
    "servico": "natal",
@@ -1320,7 +1320,7 @@
    "obs": "",
    "resolucao_origem": "1200x900",
    "kb": 185,
-   "kb_m": 72
+   "kb_m": 44
   },
   {
    "arquivo": "natal-05.webp",
@@ -1345,7 +1345,7 @@
    "obs": "",
    "resolucao_origem": "1640x2458",
    "kb": 120,
-   "kb_m": 32
+   "kb_m": 25
   },
   {
    "arquivo": "aniversario-01.webp",
@@ -1373,15 +1373,15 @@
    "obs": "",
    "resolucao_origem": "1200x1800",
    "kb": 139,
-   "kb_m": 36
+   "kb_m": 29
   },
   {
    "arquivo": "aniversario-02.webp",
    "arquivo_m": "aniversario-02-m.webp",
    "largura": 1470,
    "altura": 980,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "aniversario",
    "servico": "ensaio-aniversario",
@@ -1398,15 +1398,15 @@
    "obs": "",
    "resolucao_origem": "1470x980",
    "kb": 73,
-   "kb_m": 24
+   "kb_m": 16
   },
   {
    "arquivo": "aniversario-03.webp",
    "arquivo_m": "aniversario-03-m.webp",
    "largura": 1200,
    "altura": 800,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "aniversario",
    "servico": "ensaio-aniversario",
@@ -1423,7 +1423,7 @@
    "obs": "",
    "resolucao_origem": "1200x800",
    "kb": 33,
-   "kb_m": 13
+   "kb_m": 9
   },
   {
    "arquivo": "aniversario-04.webp",
@@ -1450,15 +1450,15 @@
    "obs": "",
    "resolucao_origem": "1037x1556",
    "kb": 29,
-   "kb_m": 9
+   "kb_m": 7
   },
   {
    "arquivo": "aniversario-infantil-01.webp",
    "arquivo_m": "aniversario-infantil-01-m.webp",
    "largura": 1800,
    "altura": 1200,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "aniversario-infantil",
    "servico": "aniversario-infantil",
@@ -1478,15 +1478,15 @@
    "obs": "",
    "resolucao_origem": "2449x1633",
    "kb": 71,
-   "kb_m": 18
+   "kb_m": 12
   },
   {
    "arquivo": "aniversario-infantil-02.webp",
    "arquivo_m": "aniversario-infantil-02-m.webp",
    "largura": 1152,
    "altura": 768,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "aniversario-infantil",
    "servico": "aniversario-infantil",
@@ -1503,7 +1503,7 @@
    "obs": "",
    "resolucao_origem": "1152x768",
    "kb": 70,
-   "kb_m": 30
+   "kb_m": 19
   },
   {
    "arquivo": "aniversario-infantil-03.webp",
@@ -1528,15 +1528,15 @@
    "obs": "",
    "resolucao_origem": "653x980",
    "kb": 57,
-   "kb_m": 33
+   "kb_m": 26
   },
   {
    "arquivo": "aniversario-infantil-04.webp",
    "arquivo_m": "aniversario-infantil-04-m.webp",
    "largura": 1470,
    "altura": 980,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "aniversario-infantil",
    "servico": "aniversario-infantil",
@@ -1555,15 +1555,15 @@
    "obs": "",
    "resolucao_origem": "1470x980",
    "kb": 88,
-   "kb_m": 29
+   "kb_m": 20
   },
   {
    "arquivo": "evento-festa-01.webp",
    "arquivo_m": "evento-festa-01-m.webp",
    "largura": 1800,
    "altura": 1201,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "evento-festa",
    "servico": "eventos",
@@ -1582,15 +1582,15 @@
    "obs": "",
    "resolucao_origem": "2088x1393",
    "kb": 79,
-   "kb_m": 20
+   "kb_m": 13
   },
   {
    "arquivo": "evento-festa-02.webp",
    "arquivo_m": "evento-festa-02-m.webp",
    "largura": 1800,
    "altura": 1201,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "evento-festa",
    "servico": "eventos",
@@ -1609,15 +1609,15 @@
    "obs": "",
    "resolucao_origem": "2088x1393",
    "kb": 63,
-   "kb_m": 17
+   "kb_m": 11
   },
   {
    "arquivo": "evento-festa-03.webp",
    "arquivo_m": "evento-festa-03-m.webp",
    "largura": 1392,
    "altura": 929,
-   "largura_m": 720,
-   "altura_m": 481,
+   "largura_m": 640,
+   "altura_m": 428,
    "orientacao": "horizontal",
    "categoria": "evento-festa",
    "servico": "eventos",
@@ -1636,15 +1636,15 @@
    "obs": "",
    "resolucao_origem": "1392x929",
    "kb": 52,
-   "kb_m": 20
+   "kb_m": 14
   },
   {
    "arquivo": "evento-festa-04.webp",
    "arquivo_m": "evento-festa-04-m.webp",
    "largura": 1800,
    "altura": 1153,
-   "largura_m": 720,
-   "altura_m": 461,
+   "largura_m": 640,
+   "altura_m": 410,
    "orientacao": "horizontal",
    "categoria": "evento-festa",
    "servico": "eventos",
@@ -1663,7 +1663,7 @@
    "obs": "",
    "resolucao_origem": "2436x1561",
    "kb": 185,
-   "kb_m": 54
+   "kb_m": 36
   },
   {
    "arquivo": "evento-festa-05.webp",
@@ -1690,15 +1690,15 @@
    "obs": "",
    "resolucao_origem": "697x1044",
    "kb": 37,
-   "kb_m": 19
+   "kb_m": 15
   },
   {
    "arquivo": "cha-01.webp",
    "arquivo_m": "cha-01-m.webp",
    "largura": 1800,
    "altura": 1200,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "cha",
    "servico": "cha-bebe-fraldas",
@@ -1715,15 +1715,15 @@
    "obs": "",
    "resolucao_origem": "2304x1536",
    "kb": 186,
-   "kb_m": 27
+   "kb_m": 18
   },
   {
    "arquivo": "cha-02.webp",
    "arquivo_m": "cha-02-m.webp",
    "largura": 1470,
    "altura": 980,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "cha",
    "servico": "cha-revelacao",
@@ -1742,7 +1742,7 @@
    "obs": "",
    "resolucao_origem": "1470x980",
    "kb": 132,
-   "kb_m": 43
+   "kb_m": 28
   },
   {
    "arquivo": "cha-03.webp",
@@ -1767,15 +1767,15 @@
    "obs": "",
    "resolucao_origem": "1161x1740",
    "kb": 130,
-   "kb_m": 34
+   "kb_m": 28
   },
   {
    "arquivo": "cha-04.webp",
    "arquivo_m": "cha-04-m.webp",
    "largura": 1470,
    "altura": 980,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "cha",
    "servico": "cha-revelacao",
@@ -1794,15 +1794,15 @@
    "obs": "",
    "resolucao_origem": "1470x980",
    "kb": 99,
-   "kb_m": 32
+   "kb_m": 19
   },
   {
    "arquivo": "cha-05.webp",
    "arquivo_m": "cha-05-m.webp",
    "largura": 1470,
    "altura": 980,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "cha",
    "servico": "cha-revelacao",
@@ -1821,15 +1821,15 @@
    "obs": "",
    "resolucao_origem": "1470x980",
    "kb": 245,
-   "kb_m": 77
+   "kb_m": 48
   },
   {
    "arquivo": "cha-06.webp",
    "arquivo_m": "cha-06-m.webp",
    "largura": 1800,
    "altura": 1147,
-   "largura_m": 720,
-   "altura_m": 459,
+   "largura_m": 640,
+   "altura_m": 408,
    "orientacao": "horizontal",
    "categoria": "cha",
    "servico": "cha-revelacao",
@@ -1846,7 +1846,7 @@
    "obs": "marca d'agua antiga da fotografa removida por recorte inferior",
    "resolucao_origem": "2449x1560",
    "kb": 145,
-   "kb_m": 35
+   "kb_m": 22
   },
   {
    "arquivo": "detalhe-01.webp",
@@ -1873,7 +1873,7 @@
    "obs": "",
    "resolucao_origem": "1306x1960",
    "kb": 161,
-   "kb_m": 42
+   "kb_m": 35
   },
   {
    "arquivo": "detalhe-02.webp",
@@ -1900,15 +1900,15 @@
    "obs": "",
    "resolucao_origem": "1306x1960",
    "kb": 54,
-   "kb_m": 14
+   "kb_m": 11
   },
   {
    "arquivo": "detalhe-03.webp",
    "arquivo_m": "detalhe-03-m.webp",
    "largura": 1206,
    "altura": 804,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "detalhe",
    "servico": "cha-bebe-fraldas",
@@ -1927,7 +1927,7 @@
    "obs": "",
    "resolucao_origem": "1206x804",
    "kb": 90,
-   "kb_m": 39
+   "kb_m": 26
   },
   {
    "arquivo": "corporativo-01.webp",
@@ -1954,7 +1954,7 @@
    "obs": "",
    "resolucao_origem": "1306x1960",
    "kb": 99,
-   "kb_m": 23
+   "kb_m": 18
   },
   {
    "arquivo": "corporativo-02.webp",
@@ -1979,7 +1979,7 @@
    "obs": "",
    "resolucao_origem": "980x1470",
    "kb": 23,
-   "kb_m": 6
+   "kb_m": 5
   },
   {
    "arquivo": "corporativo-03.webp",
@@ -2004,7 +2004,7 @@
    "obs": "",
    "resolucao_origem": "980x1470",
    "kb": 73,
-   "kb_m": 17
+   "kb_m": 13
   },
   {
    "arquivo": "corporativo-04.webp",
@@ -2029,7 +2029,7 @@
    "obs": "",
    "resolucao_origem": "980x1470",
    "kb": 69,
-   "kb_m": 17
+   "kb_m": 13
   },
   {
    "arquivo": "corporativo-05.webp",
@@ -2054,7 +2054,7 @@
    "obs": "",
    "resolucao_origem": "1306x1960",
    "kb": 141,
-   "kb_m": 20
+   "kb_m": 15
   },
   {
    "arquivo": "corporativo-06.webp",
@@ -2079,15 +2079,15 @@
    "obs": "",
    "resolucao_origem": "1600x2400",
    "kb": 121,
-   "kb_m": 21
+   "kb_m": 16
   },
   {
    "arquivo": "corporativo-07.webp",
    "arquivo_m": "corporativo-07-m.webp",
    "largura": 1200,
    "altura": 800,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "corporativo",
    "servico": "ensaio-corporativo-feminino",
@@ -2104,7 +2104,7 @@
    "obs": "",
    "resolucao_origem": "1200x800",
    "kb": 38,
-   "kb_m": 14
+   "kb_m": 10
   },
   {
    "arquivo": "corporativo-08.webp",
@@ -2129,7 +2129,7 @@
    "obs": "",
    "resolucao_origem": "980x1470",
    "kb": 71,
-   "kb_m": 15
+   "kb_m": 12
   },
   {
    "arquivo": "corporativo-09.webp",
@@ -2154,7 +2154,7 @@
    "obs": "",
    "resolucao_origem": "1306x1960",
    "kb": 67,
-   "kb_m": 19
+   "kb_m": 15
   },
   {
    "arquivo": "corporativo-10.webp",
@@ -2179,7 +2179,7 @@
    "obs": "",
    "resolucao_origem": "1306x1960",
    "kb": 70,
-   "kb_m": 18
+   "kb_m": 14
   },
   {
    "arquivo": "corporativo-11.webp",
@@ -2204,7 +2204,7 @@
    "obs": "",
    "resolucao_origem": "1600x2400",
    "kb": 134,
-   "kb_m": 24
+   "kb_m": 18
   },
   {
    "arquivo": "debutante-01.webp",
@@ -2229,7 +2229,7 @@
    "obs": "adolescente (menor de idade); original 1107x1660",
    "resolucao_origem": "1107x1660",
    "kb": 235,
-   "kb_m": 57
+   "kb_m": 45
   },
   {
    "arquivo": "debutante-02.webp",
@@ -2254,15 +2254,15 @@
    "obs": "adolescente (menor de idade)",
    "resolucao_origem": "1045x1568",
    "kb": 68,
-   "kb_m": 22
+   "kb_m": 18
   },
   {
    "arquivo": "debutante-03.webp",
    "arquivo_m": "debutante-03-m.webp",
    "largura": 1023,
    "altura": 475,
-   "largura_m": 720,
-   "altura_m": 334,
+   "largura_m": 640,
+   "altura_m": 297,
    "orientacao": "horizontal",
    "categoria": "debutante",
    "servico": "debutante",
@@ -2279,15 +2279,15 @@
    "obs": "adolescente (menor de idade); recorte de colagem (1029 px de largura)",
    "resolucao_origem": "1023x475",
    "kb": 99,
-   "kb_m": 52
+   "kb_m": 33
   },
   {
    "arquivo": "debutante-04.webp",
    "arquivo_m": "debutante-04-m.webp",
    "largura": 1023,
    "altura": 474,
-   "largura_m": 720,
-   "altura_m": 334,
+   "largura_m": 640,
+   "altura_m": 297,
    "orientacao": "horizontal",
    "categoria": "debutante",
    "servico": "debutante",
@@ -2304,7 +2304,7 @@
    "obs": "adolescente (menor de idade); recorte de colagem (1029 px de largura)",
    "resolucao_origem": "1023x474",
    "kb": 83,
-   "kb_m": 43
+   "kb_m": 27
   },
   {
    "arquivo": "retrato-fotografa-01.webp",
@@ -2336,15 +2336,15 @@
    "obs": "",
    "resolucao_origem": "800x1200",
    "kb": 13,
-   "kb_m": 5
+   "kb_m": 4
   },
   {
    "arquivo": "bastidor-01.webp",
    "arquivo_m": "bastidor-01-m.webp",
    "largura": 1200,
    "altura": 800,
-   "largura_m": 720,
-   "altura_m": 480,
+   "largura_m": 640,
+   "altura_m": 427,
    "orientacao": "horizontal",
    "categoria": "bastidor",
    "servico": "sobre",
@@ -2368,15 +2368,15 @@
    "obs": "",
    "resolucao_origem": "1200x800",
    "kb": 22,
-   "kb_m": 11
+   "kb_m": 7
   },
   {
    "arquivo": "natal-06.webp",
    "arquivo_m": "natal-06-m.webp",
    "largura": 1770,
    "altura": 2240,
-   "largura_m": 720,
-   "altura_m": 911,
+   "largura_m": 640,
+   "altura_m": 810,
    "orientacao": "vertical",
    "categoria": "natal",
    "servico": "natal",
@@ -2396,15 +2396,15 @@
    "obs": "Luz de Natal",
    "resolucao_origem": "1770x2240",
    "kb": 341,
-   "kb_m": 61
+   "kb_m": 33
   },
   {
    "arquivo": "casamento-09.webp",
    "arquivo_m": "casamento-09-m.webp",
    "largura": 1728,
    "altura": 2266,
-   "largura_m": 720,
-   "altura_m": 944,
+   "largura_m": 640,
+   "altura_m": 839,
    "orientacao": "vertical",
    "categoria": "casamento",
    "servico": "casamento",
@@ -2424,15 +2424,15 @@
    "obs": "Ensaio no palacete",
    "resolucao_origem": "1728x2266",
    "kb": 494,
-   "kb_m": 107
+   "kb_m": 55
   },
   {
    "arquivo": "casal-09.webp",
    "arquivo_m": "casal-09-m.webp",
    "largura": 1728,
    "altura": 2312,
-   "largura_m": 720,
-   "altura_m": 963,
+   "largura_m": 640,
+   "altura_m": 856,
    "orientacao": "vertical",
    "categoria": "casal",
    "servico": "ensaio-casal",
@@ -2452,7 +2452,7 @@
    "obs": "Encontro ao entardecer",
    "resolucao_origem": "1728x2312",
    "kb": 366,
-   "kb_m": 90
+   "kb_m": 45
   }
  ]
 }

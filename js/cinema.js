@@ -21,10 +21,10 @@
     fig.setAttribute("aria-label", "Três histórias fotografadas pela Shofs");
     var grade = document.createElement("div"); grade.className = "cine-faixa-grade";
     var rotulos = { "natal-06.webp": "Retrato de Natal", "casamento-09.webp": "Ensaio no palacete", "casal-09.webp": "Amor ao entardecer" };
+    var celular = window.matchMedia && window.matchMedia("(max-width: 640px)").matches;
     fotos.forEach(function (f, i) {
       var quadro = document.createElement("figure"); quadro.className = "cine-faixa-card";
-      var im = new Image(); im.alt = f.alt || "Fotografia do portfólio Shofs"; im.decoding = "async"; im.loading = "lazy"; im.src = S.foto(f.f);
-      if (f.m && f.w) { im.srcset = S.foto(f.m) + " " + (f.mw || 720) + "w, " + S.foto(f.f) + " " + f.w + "w"; im.sizes = "(max-width: 640px) 100vw, 33.333vw"; }
+      var im = new Image(); im.alt = f.alt || "Fotografia do portfólio Shofs"; im.decoding = "async"; im.loading = "lazy"; im.src = S.foto(celular && f.m ? f.m : f.f);
       if (f.pos) im.style.objectPosition = f.pos;
       var legenda = document.createElement("figcaption"); legenda.className = "cine-faixa-legenda";
       var num = document.createElement("span"); num.className = "cine-faixa-numero"; num.textContent = "0" + (i + 1);

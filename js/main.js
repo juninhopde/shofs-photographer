@@ -62,11 +62,12 @@
   /* ---------- hero: troca suave de fotos ---------- */
   function montaCarrossel(host, itens, intervalo) {
     if (!host || !itens || !itens.length) return;
+    var celular = window.matchMedia && window.matchMedia("(max-width: 700px)").matches;
+    if (celular && host.id === "hero-bg") itens = itens.slice(0, 1);
     var imgs = itens.map(function (it, i) {
       var im = new Image(); im.alt = ""; im.decoding = "async";
       if (i > 0) im.loading = "lazy"; else im.fetchPriority = "high";
-      if (it.m && it.w) { im.srcset = foto(it.m) + " " + (it.mw || 720) + "w, " + foto(it.f) + " " + it.w + "w"; im.sizes = "100vw"; }
-      im.src = foto(it.f); im.style.objectPosition = it.pos || "50% 40%";
+      im.src = foto(celular && it.m ? it.m : it.f); im.style.objectPosition = it.pos || "50% 40%";
       host.appendChild(im); return im;
     });
     var atual = 0; imgs[0].classList.add("on");
