@@ -98,7 +98,11 @@
       b.setAttribute("aria-label", "Ampliar foto: " + (g.alt || "portfólio"));
       var im = new Image(); im.src = foto(g.m || g.f); im.alt = g.alt || ""; im.loading = "lazy"; im.decoding = "async";
       if (g.mw && g.mh) { im.width = g.mw; im.height = g.mh; }
-      b.appendChild(im); galeria.appendChild(b);
+      b.appendChild(im);
+      var etiqueta = el("span", "g-legenda");
+      etiqueta.appendChild(el("span", "g-legenda-cat", g.cat || "Portfólio"));
+      etiqueta.appendChild(el("span", "g-legenda-acao", "Ver fotografia"));
+      b.appendChild(etiqueta); galeria.appendChild(b);
     });
     var nomes = {}; (FOTOS.categorias || []).forEach(function (c) { nomes[c.id] = c.nome; });
     var presentes = []; itens.forEach(function (g) { if (presentes.indexOf(g.cat) < 0) presentes.push(g.cat); });
@@ -142,6 +146,8 @@
   function mostraLb() {
     var g = itens[visiveis[lbPos]]; if (!g) return;
     lbImg.src = foto(g.f); lbImg.alt = g.alt || ""; lbCap.textContent = g.alt || "";
+    var numero = $("#lb-count"); if (numero) numero.textContent = String(lbPos + 1).padStart(2, "0") + " / " + String(visiveis.length).padStart(2, "0");
+    var stage = $(".lb-stage", lb); if (stage) { stage.dataset.cat = g.cat || ""; stage.style.setProperty("--lb-photo", "url(\"" + foto(g.f).replace(/[\"\\]/g, "\\$&") + "\")"); }
     var vizinho = itens[visiveis[(lbPos + 1) % visiveis.length]]; if (vizinho) { var pre = new Image(); pre.src = foto(vizinho.f); }
   }
   function abreLb(pos) {

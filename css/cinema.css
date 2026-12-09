@@ -22,6 +22,8 @@ h1, h2 { text-wrap: balance; }
 }
 .g-item:hover::before, .g-item:focus-visible::before { opacity: 1; transform: none; }
 .g-item { box-shadow: 0 18px 40px -30px rgba(20,17,13,.55); }
+.g-item .g-legenda { background: linear-gradient(180deg, transparent, rgba(15,12,9,.68)); }
+.lb[data-cat] .lb-stage::after { content: attr(data-cat); position: absolute; right: clamp(18px,3vw,44px); bottom: clamp(18px,3vw,44px); color: var(--gold-l); font-size: .62rem; letter-spacing: .2em; text-transform: uppercase; padding: 7px 11px; border: 1px solid rgba(226,207,166,.5); background: rgba(16,15,14,.48); backdrop-filter: blur(8px); }
 
 /* ---------- faixa de tela ampla (foto do proprio portfolio, decorativa) ---------- */
 .cine-faixa { position: relative; margin: 0; height: clamp(240px, 42vw, 580px); overflow: hidden; background: var(--ink); }
